@@ -1,10 +1,142 @@
+<!--
+
+ TIBÉRIO | DASHBOARD v7.1 - TODOS OS EMPREENDIMENTOS
+
+ DOCUMENTAÇÃO OFICIAL - ESTE BLOCO DEVE SER MANTIDO EM TODAS AS VERSÕES.
+ MOTIVO: usuário está em computador público, perfil que não salva.
+ Ao exportar este arquivo HTML para o ChatGPT / outro chat, TODA a história,
+ regras, dados e arquitetura devem estar dentro deste próprio documento.
+ NUNCA depender da memória do chat. NUNCA apagar este bloco.
+
+  1. O QUE É ESTE DASHBOARD
+
+ Dashboard de vendas da construtora Tibério.
+ NÃO é dashboard de um único empreendimento.
+ Mostra TODOS os empreendimentos que estiverem dentro de espelhos.json.
+ Ex: Hello Santana, Max Belém, Blend, etc.
+ Título correto: "Dashboard de Vendas Tibério - Todos os Empreendimentos"
+ Título ERRADO (não usar nunca mais): "Dashboard Hello Santana"
+ Hello Santana é apenas o empreendimento #1 cadastrado, não o dono do dashboard.
+
+  2. HISTÓRICO DE VERSÕES
+
+ v1-v5: Dados grudados dentro do HTML. Erro: cada atualização quebrava o HTML.
+        Tinha "Bloco A" sem nome do empreendimento, misturado com catálogo Normando (38 fichas).
+        Catálogo Normando foi EXCLUÍDO a pedido do usuário. Não voltar com ele.
+ v6.0 (18/12/2026): Zerado tudo. Começou do zero. Sem Bloco A, sem catálogo, sem valores.
+        localStorage tiberio_v6. Formulário manual para adicionar espelho.
+ v7.0 (18/12/2026): Nova arquitetura em 3 arquivos para GitHub Pages:
+        index.html (dashboard) + espelhos.html (só espelhos) + espelhos.json (dados).
+        ERRO da v7.0: título estava "Dashboard Hello Santana". Corrigido na v7.1.
+ v7.1 (18/12/2026 - ESTA VERSÃO): Título genérico Tibério / Todos os Empreendimentos.
+        Documentação completa embutida neste arquivo.
+        Hello Santana continua como empreendimento #1, só no seletor e no JSON.
+        Layout travado: 1200px, cores #0b1e3a / #7dd3a8, fonte Segoe UI.
+        Comissão padrão: 2,2%. Simulador de comissão COMEÇA MINIMIZADO.
+
+  3. ARQUITETURA - 3 ARQUIVOS NA MESMA PASTA / MESMO REPOSITÓRIO GITHUB
+
+ /repositorio/
+   ├── index.html     <- ESTE ARQUIVO. Dashboard principal. SÓ CONSULTA. Nunca tem dados dentro.
+   ├── espelhos.html  <- Página só dos espelhos. Para conferir / imprimir / mandar para corretor.
+   └── espelhos.json  <- ÚNICO lugar com dados. Os 2 HTMLs fazem fetch('espelhos.json').
+
+ REGRA DE OURO: Para atualizar espelho, mexer SÓ no espelhos.json.
+ NUNCA editar dados dentro de index.html ou espelhos.html.
+
+ GitHub Pages: Settings > Pages > Branch main > / (root) > Save
+ Link final: https://seu-usuario.github.io/nome-do-repo/
+ ATENÇÃO: Abrir index.html clicando 2x (file://) BLOQUEIA o fetch por segurança.
+          Tem que abrir via GitHub Pages (https://) ou servidor local.
+
+  4. AUTOMAÇÃO DIRETA NO PORTAL DA TIBÉRIO - DECISÃO DEFINITIVA
+
+ PERGUNTA DO USUÁRIO (18/12/2026): "O HTML consegue consultar direto o banco da Tibério
+ com meu login e senha e atualizar em tempo real?"
+ RESPOSTA: NÃO. Decisão: ESQUECER automação direta. Continuar manual via TXT.
+ MOTIVOS:
+    - Portal Tibério não tem API pública. Não existe api.tiberio.com.br/espelho oficial.
+    - Navegador bloqueia CORS: outro site não pode ler dados do portal.
+    - NUNCA colocar login/senha do usuário dentro do HTML. Qualquer um veria no código-fonte,
+    GitHub público exporia a senha, conta poderia ser bloqueada por acesso automatizado.
+ FLUXO OFICIAL APROVADO:
+    1. Usuário entra no portal Tibério com login/senha dele
+    2. Copia o espelho e cola TXT no chat
+    3. Chat converte TXT -> espelhos.json
+    4. Usuário substitui SÓ o espelhos.json no GitHub
+    5. Dashboard atualiza sozinho, sem mexer no HTML
+ FUTURO (só se Tibério liberar): API oficial com token somente leitura, sem senha pessoal.
+ Pedido sugerido ao TI/gerente: "Preciso de acesso via API / token somente leitura ao espelho
+ de vendas do Domino, para atualizar meu dashboard interno, sem usar minha senha pessoal."
+
+  5. EMPREENDIMENTOS CADASTRADOS ATÉ ESTA VERSÃO
+
+ #1 - Hello Santana - Bloco A
+     ID interno: hello-santana-bloco-a
+     Código: HS #24
+     Endereço: Rua Conselheiro Moreira de Barros, 1773, Santana, São Paulo
+     Fase: Pronto para morar
+     Data do espelho: 18/12/2026 14:35:38
+     Fonte: ESPELHO_DOMINO
+     Total: 188 | Disponíveis: 25 | Aprovadas: 158 | Pendência: 2 | Crédito SFH: 2 | Devolvido: 1 | Em Simulação: 0
+     % Vendido: 84,0% (158/188)
+     Tipologia: Studios, 1 e 2 dormitórios. Área útil: 27,67 a 40,99 m²
+     Vagas: 1 vaga em 60 aptos de 1 e 2 dorms; studios sem vaga
+     Leads 30 dias: 226 | Vendas 30 dias: 0
+     VGV disponível: R$ 9.162.900 | Ticket médio: R$ 366.516
+     Comissão 2,2% se vender tudo disponível: R$ 201.584
+     Menor preço: R$ 296.000 (unidades 107, 607, 907 - 27,7m², 0 VG)
+     Com vaga: SÓ 3 unidades (1008, 1009, 1412)
+     Descrição: Esquina com Rua José Leite de Almeida. Av. Eng. Caetano Álvares e ciclofaixa a 250m,
+       ponto de ônibus a 60m, Terminal e Metrô Santana a 10 min de carro.
+       Extra a 350m, Santana Parque Shopping a 850m.
+     Lazer: Piscina adulto, Piscina infantil, Deck molhado, Solário, Espaço fit, Playground,
+       Salão de festas, Churrasqueira, Pet Place, Bicicletário
+     Unidades (25): 101-297000, 107-296000, 110-399000, 111-398000, 211-398000, 301-297000,
+       310-399000, 401-297000, 501-297000, 508-396000, 603-391000, 604-396000, 607-296000,
+       611-398000, 612-391000, 705-422200, 808-396000, 809-380800, 907-296000, 1008-487600 (1VG),
+       1009-446200 (1VG), 1107-296200, 1301-300800, 1307-299900, 1412-491200 (1VG)
+     Texto de venda: "🏠 HELLO SANTANA - ÚLTIMAS 25 UNIDADES (84% VENDIDO) - Pronto para morar -
+       A partir de R$ 296.000 - 27,7m² a 41m² - Só 3 com vaga - Simule agora no Domino!"
+
+ #2 - (VAZIO - aguardando próximo TXT do usuário)
+     Próximos esperados: Max Belém, etc. Quando usuário mandar TXT, adicionar como #2, #3...
+
+  6. REGRAS FIXAS - NÃO QUEBRAR NUNCA
+
+  - Sem preço inventado. Sem catálogo importado. Sem Bloco A sem nome.
+  - Cada empreendimento tem: nome EXATO + bloco/torre, fonte, data do espelho, status do valor
+   (ESPELHO_DOMINO / TABELAO / TERCEIROS / SEM_VALOR).
+  - Fontes oficiais: tiberio.com.br | corretorassociadotiberio.com.br
+  - Comissão padrão 2,2%. Simulador sempre começa minimizado.
+  - Plano de Vendas Tibério - Comprador em até 24h: 0-1h LIGAR, 1-3h SIMULAR, 3-8h PROVA+URGÊNCIA, 8-24h FECHAR.
+   Regras: Ligar, não mandar texto frio. Confirmar -> ativar no corporativo -> registrar no CRM.
+   Limite WhatsApp: 5 novos/dia.
+  - Layout: 1200px, cores #0b1e3a / #7dd3a8, fonte Segoe UI, funciona em qualquer SO.
+  - Meta: noindex, nofollow. Uso interno, não indexar no Google.
+  - NUNCA colocar login/senha no código. NUNCA prometer consulta direta ao portal Tibério.
+  - Ao exportar para ChatGPT: copiar ESTE arquivo inteiro, incluindo este bloco de documentação.
+
+  7. COMO ADICIONAR NOVO EMPREENDIMENTO (para o ChatGPT futuro)
+
+  1. Usuário manda TXT do espelho (copiado do portal Tibério).
+  2. Converter TXT para objeto JSON e ADICIONAR dentro do array em espelhos.json.
+    Nunca apagar os empreendimentos antigos, só adicionar o novo.
+  3. Atualizar este bloco de documentação: adicionar #2, #3... com total, disponíveis,
+    aprovadas, VGV, menor preço, data do espelho.
+  4. Incrementar versão: v7.1 -> v7.2 -> v7.3...
+  5. Manter título genérico: Dashboard Tibério | Todos os Empreendimentos.
+  6. Devolver: espelhos.json atualizado + index.html atualizado (só doc + versão, se precisar).
+ VERSÃO: 7.1 | DATA: 18/12/2026 | BASE: espelhos.json | STATUS: Hello Santana #1 cadastrado
+
+-->
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dashboard Tibério v7.0 | Hello Santana</title>
-<meta name="description" content="Dashboard Tibério v7.0. Consulta espelhos.json. Hello Santana, comissão 2,2%, Plano 24h.">
+<title>Dashboard Tibério v7.1 | Todos os Empreendimentos</title>
+<meta name="description" content="Dashboard Tibério v7.1 - Todos os empreendimentos da construtora Tibério. Consulta espelhos.json. Hello Santana, Max Belém e outros. Comissão 2,2%, Plano 24h.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0b1e3a">
 <style>
@@ -15,7 +147,7 @@ header{background:#0b1e3a;color:#fff;border-radius:16px;padding:22px}header h1{f
 .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0}.kpi{background:#fff;border-radius:14px;padding:16px;border:1px solid #e5e7eb}.kpi small{font-size:11px;font-weight:700;color:#666}.kpi b{font-size:20px;display:block;margin-top:6px}
 .panel{background:#fff;border-radius:16px;padding:18px;border:1px solid #e5e7eb;margin-bottom:14px}
 .filters{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr 1fr;gap:10px}.filters input,.filters select{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px}
-.btn{background:#16a34a;color:#fff;border:0;padding:12px 14px;border-radius:10px;font-weight:700;cursor:pointer;min-height:44px}.btn-dark{background:#0b1e3a}.btn-ghost{background:#fff;color:#111;border:1px solid #ddd}.btn-red{background:#dc2626}.btn-purple{background:#7c3aed}
+.btn{background:#16a34a;color:#fff;border:0;padding:12px 14px;border-radius:10px;font-weight:700;cursor:pointer;min-height:44px}.btn-dark{background:#0b1e3a}.btn-ghost{background:#fff;color:#111;border:1px solid #ddd}.btn-purple{background:#7c3aed}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.chip{padding:10px 12px;border-radius:20px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:600}
 .grid2{display:grid;grid-template-columns:1.6fr 1fr;gap:14px}
 .pill{font-size:11px;font-weight:800;padding:4px 8px;border-radius:20px}.pill.vg{background:#e0e7ff;color:#3730a3}.pill.novg{background:#f3f4f6;color:#555}.pill.best{background:#fef3c7;color:#92400e}.pill.scarce{background:#fee2e2;color:#991b1b}
@@ -29,31 +161,26 @@ footer{background:#0b1e3a;color:#fff;border-radius:16px;padding:20px 22px;displa
 </head>
 <body>
 <div class="wrap">
-<header><div class="badge">TIBÉRIO • V7.0 • DADOS EM espelhos.json</div><h1>Dashboard de Vendas<br><span id="tituloEmp">Carregando...</span></h1><p id="subEmp">Consultando espelhos.json...</p></header>
-<div class="seletor"><div style="flex:2"><label>🏢 EMPREENDIMENTO</label><select id="selectEmp" onchange="trocarEmp()" style="padding:12px;border-radius:10px;border:1px solid #ddd;width:100%;font-weight:700"></select></div><div><a class="btn btn-dark" style="display:block;text-align:center;text-decoration:none;line-height:22px" href="espelhos.html">📋 Ver só Espelhos</a></div><div><a class="btn btn-purple" style="display:block;text-align:center;text-decoration:none;line-height:22px" href="https://www.corretorassociadotiberio.com.br/" target="_blank" rel="noopener">🌐 Site Oficial</a></div></div>
-<div class="panel" id="comparativoPanel"><h2>⚖️ Comparativo — marque 2+</h2><div id="checkComparativo" style="display:flex;gap:10px;flex-wrap:wrap"></div><button class="btn btn-dark" style="margin-top:10px" onclick="comparar()">Comparar</button><div id="resultadoComparativo"></div></div>
-<div class="kpis"><div class="kpi"><small>DISPONÍVEIS</small><b id="kpiQtd">0</b><span id="kpiTotal"></span></div><div class="kpi"><small>VGV FILTRADO</small><b id="kpiVgv">-</b></div><div class="kpi"><small>TICKET MÉDIO</small><b id="kpiTicket">-</b></div><div class="kpi"><small>💰 COMISSÃO 2,2%</small><b id="kpiComissao">-</b></div><div class="kpi"><small>% VENDIDO</small><b id="kpiVend">-</b><span id="kpiDispPct"></span></div><div class="kpi"><small>MENOR PREÇO</small><b id="kpiMin">-</b><span id="kpiMinUnid"></span></div></div>
+<header><div class="badge">TIBÉRIO • V7.1 • TODOS OS EMPREENDIMENTOS • DADOS EM espelhos.json</div><h1>Dashboard de Vendas Tibério<br><span>Todos os Empreendimentos</span></h1><p>Selecione abaixo o empreendimento. Dados: <span id="totalEmpHeader">-</span> • Fonte: Espelho Domino / Tabelão • <a href="https://www.corretorassociadotiberio.com.br/" target="_blank" rel="noopener" style="color:#7dd3a8;font-weight:700">corretorassociadotiberio.com.br ↗</a></p></header>
+<div class="seletor"><div style="flex:2"><label>🏢 EMPREENDIMENTO SELECIONADO — TODOS DA TIBÉRIO</label><select id="selectEmp" onchange="trocarEmp()" style="padding:12px;border-radius:10px;border:1px solid #ddd;width:100%;font-weight:700"></select></div><div><a class="btn btn-dark" style="display:block;text-align:center;text-decoration:none;line-height:22px" href="espelhos.html">📋 Ver só Espelhos</a></div><div><a class="btn btn-purple" style="display:block;text-align:center;text-decoration:none;line-height:22px" href="https://www.corretorassociadotiberio.com.br/" target="_blank" rel="noopener">🌐 Site Oficial</a></div></div>
+<div class="panel"><h2>⚖️ Comparativo — todos os empreendimentos, marque 2+</h2><div id="checkComparativo" style="display:flex;gap:10px;flex-wrap:wrap"></div><button class="btn btn-dark" style="margin-top:10px" onclick="comparar()">Comparar Selecionados</button><div id="resultadoComparativo"></div></div>
+<div class="kpis"><div class="kpi"><small>DISPONÍVEIS (empreendimento selecionado)</small><b id="kpiQtd">0</b><span id="kpiTotal"></span></div><div class="kpi"><small>VGV FILTRADO</small><b id="kpiVgv">-</b></div><div class="kpi"><small>TICKET MÉDIO</small><b id="kpiTicket">-</b></div><div class="kpi"><small>💰 COMISSÃO 2,2%</small><b id="kpiComissao">-</b></div><div class="kpi"><small>% VENDIDO</small><b id="kpiVend">-</b><span id="kpiDispPct"></span></div><div class="kpi"><small>MENOR PREÇO</small><b id="kpiMin">-</b><span id="kpiMinUnid"></span></div></div>
 <details class="simulador panel"><summary>💰 Simulador de Comissão — minimizado, clique para abrir</summary><div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:14px"><div><label>% Comissão</label><input id="percComissao" type="number" value="2.2" step="0.1" oninput="atualizarComissao()" style="padding:12px;border-radius:10px;border:1px solid #ddd;width:100%"></div><div><label>Valor da venda</label><input id="valorVenda" type="number" value="396000" oninput="atualizarComissao()" style="padding:12px;border-radius:10px;border:1px solid #ddd;width:100%"></div><div><label>Você ganha</label><div id="resultadoComissao" style="font-size:22px;font-weight:800;color:#7c3aed">R$ 8.712</div></div></div></details>
-<div class="panel" style="border:2px solid #ea580c"><h2>🚀 PLANO DE VENDAS TIBÉRIO — Comprador em até 24h</h2><div class="timeline"><div class="step"><b>⏰ 0-1h LIGAR</b><p>Ligue, não mande texto frio. Hello Santana tem 226 leads em 30 dias e 0 vendas — lead esfriando.</p></div><div class="step"><b>⏰ 1-3h SIMULAR</b><p>Simule no Domino. Mande 2 opções: menor preço + melhor custo-benefício.</p></div><div class="step"><b>⏰ 3-8h PROVA + URGÊNCIA</b><p>Pronto para morar + 84% vendido + só 3 com vaga.</p></div><div class="step"><b>⏰ 8-24h FECHAR</b><p>Confirme → ative no corporativo → registre no CRM.</p></div></div></div>
-<div class="panel"><h2>🔍 Filtros</h2><div class="filters"><input id="busca" placeholder="Buscar unidade" oninput="filtrar()"><select id="area" onchange="filtrar()"><option value="">Todas áreas</option></select><select id="vg" onchange="filtrar()"><option value="">0 ou 1 vaga</option><option value="0">0 VG</option><option value="1">1 VG</option></select><select id="preco" onchange="filtrar()"><option value="">Qualquer preço</option><option value="0-310000">Até R$ 310 mil</option><option value="310001-400000">R$ 310 mil a R$ 400 mil</option><option value="400001-999999">Acima de R$ 400 mil</option></select><select id="ordem" onchange="filtrar()"><option value="preco-asc">Menor preço</option><option value="preco-desc">Maior preço</option><option value="area-desc">Maior área</option><option value="m2-asc">Menor R$/m²</option><option value="unidade">Unidade</option></select></div><div style="margin-top:12px">Mostrando <b id="count">0</b> • R$/m² <b id="m2medio">-</b> • Comissão <b id="comissaoFiltrada">-</b> • <span id="dica"></span></div></div>
-<div class="grid2"><div class="panel"><h2>📋 Unidades — <span id="tituloTabela"></span></h2><div id="fonteEmp" style="font-size:12px;color:#777;margin-bottom:8px"></div><div style="overflow:auto"><table><thead><tr><th>Unidade</th><th>Área</th><th>VG</th><th>Preço</th><th>R$/m²</th><th>💰 Comissão</th><th>Destaque</th><th>Ação</th></tr></thead><tbody id="tbody"></tbody></table></div></div><div><div class="panel"><h2>🎯 Priorizar</h2><p id="priorizar" style="font-size:13px;color:#555;line-height:1.6"></p><textarea id="textoVenda" style="margin-top:10px;width:100%;padding:10px;border-radius:10px;border:1px dashed #bbb;background:#fffdf0" readonly></textarea><button class="btn" style="width:100%;margin-top:8px" onclick="copiar()">Copiar texto</button></div><div class="panel"><h2>📊 Funil + Leads</h2><div id="funil"></div></div><div class="panel"><h2>📍 Sobre</h2><p id="sobre" style="font-size:13px;color:#555;line-height:1.6"></p><p id="lazer" style="font-size:13px;color:#555;line-height:1.6;margin-top:8px"></p></div></div></div>
-<footer><div><b>TIBÉRIO • v7.0 • Dados em espelhos.json</b><br><span>Fontes: tiberio.com.br • corretorassociadotiberio.com.br</span></div><div style="text-align:right"><b>Versão 7.0</b><br><span>18/12/2026 • Hello Santana #1</span></div></footer>
+<div class="panel" style="border:2px solid #ea580c"><h2>🚀 PLANO DE VENDAS TIBÉRIO — Comprador em até 24h</h2><div class="timeline"><div class="step"><b>⏰ 0-1h LIGAR</b><p>Ligue, não mande texto frio.</p></div><div class="step"><b>⏰ 1-3h SIMULAR</b><p>Simule no Domino. Mande 2 opções.</p></div><div class="step"><b>⏰ 3-8h PROVA + URGÊNCIA</b><p>Prova real do espelho + urgência.</p></div><div class="step"><b>⏰ 8-24h FECHAR</b><p>Confirme → ative no corporativo → registre no CRM.</p></div></div></div>
+<div class="panel"><h2>🔍 Filtros do empreendimento selecionado</h2><div class="filters"><input id="busca" placeholder="Buscar unidade" oninput="filtrar()"><select id="area" onchange="filtrar()"><option value="">Todas áreas</option></select><select id="vg" onchange="filtrar()"><option value="">0 ou 1 vaga</option><option value="0">0 VG</option><option value="1">1 VG</option></select><select id="preco" onchange="filtrar()"><option value="">Qualquer preço</option><option value="0-310000">Até R$ 310 mil</option><option value="310001-400000">R$ 310 mil a R$ 400 mil</option><option value="400001-999999">Acima de R$ 400 mil</option></select><select id="ordem" onchange="filtrar()"><option value="preco-asc">Menor preço</option><option value="preco-desc">Maior preço</option><option value="area-desc">Maior área</option><option value="m2-asc">Menor R$/m²</option><option value="unidade">Unidade</option></select></div><div style="margin-top:12px">Mostrando <b id="count">0</b> • R$/m² <b id="m2medio">-</b> • Comissão <b id="comissaoFiltrada">-</b> • <span id="dica"></span></div></div>
+<div class="grid2"><div class="panel"><h2>📋 Unidades — <span id="tituloTabela"></span></h2><div id="fonteEmp" style="font-size:12px;color:#777;margin-bottom:8px"></div><div style="overflow:auto"><table><thead><tr><th>Unidade</th><th>Área</th><th>VG</th><th>Preço</th><th>R$/m²</th><th>💰 Comissão</th><th>Destaque</th><th>Ação</th></tr></thead><tbody id="tbody"></tbody></table></div></div><div><div class="panel"><h2>🎯 Priorizar</h2><p id="priorizar" style="font-size:13px;color:#555;line-height:1.6"></p><textarea id="textoVenda" style="margin-top:10px;width:100%;padding:10px;border-radius:10px;border:1px dashed #bbb;background:#fffdf0" readonly></textarea><button class="btn" style="width:100%;margin-top:8px" onclick="copiar()">Copiar texto</button></div><div class="panel"><h2>📊 Funil + Leads</h2><div id="funil"></div></div><div class="panel"><h2>📍 Sobre o empreendimento selecionado</h2><p id="sobre" style="font-size:13px;color:#555;line-height:1.6"></p><p id="lazer" style="font-size:13px;color:#555;line-height:1.6;margin-top:8px"></p></div></div></div>
+<footer><div><b>TIBÉRIO • v7.1 • TODOS OS EMPREENDIMENTOS</b><br><span>Fontes: tiberio.com.br • corretorassociadotiberio.com.br • Documentação dentro deste arquivo</span></div><div style="text-align:right"><b>Versão 7.1</b><br><span>18/12/2026 • Dados em espelhos.json • Hello Santana #1</span></div></footer>
 </div>
 <script>
-const COMISSAO=0.022;
-let ESPELHOS=[]; let empId="";
+const COMISSAO=0.022;let ESPELHOS=[];let empId="";
 function fmt(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0})}
 function getEmp(){return ESPELHOS.find(e=>e.id===empId)||ESPELHOS[0]}
-async function carregar(){
-  try{const r=await fetch('espelhos.json');ESPELHOS=await r.json()}
-  catch(e){document.getElementById('tituloEmp').innerText="Erro: coloque espelhos.json na mesma pasta / GitHub Pages. Abrir por file:// bloqueia o fetch.";return}
-  empId=ESPELHOS[0]?.id||"";montarSelect();filtrar();atualizarComissao();
-}
-function montarSelect(){const s=document.getElementById('selectEmp');s.innerHTML='';ESPELHOS.forEach(e=>{const o=document.createElement('option');o.value=e.id;o.textContent=`${e.nome} (${e.unidades.length} disp.)`;if(e.id===empId)o.selected=true;s.appendChild(o)});const emp=getEmp();if(!emp)return;document.getElementById('tituloEmp').innerText=emp.nome;document.getElementById('subEmp').innerText=`${emp.endereco} • ${emp.codigo} • ${emp.fase} • Data espelho: ${emp.dataEspelho}`;document.getElementById('tituloTabela').innerText=emp.nome;document.getElementById('textoVenda').value=emp.textoVenda||'';document.getElementById('fonteEmp').innerText=`Fonte: ${emp.fonte} • ${emp.dataEspelho}`;document.getElementById('sobre').innerText=emp.descricao||'';document.getElementById('lazer').innerText="Lazer: "+(emp.lazer||[]).join(" • ");const areas=[...new Set(emp.unidades.map(u=>String(u.area)))].sort((a,b)=>a-b);document.getElementById('area').innerHTML='<option value="">Todas áreas</option>'+areas.map(a=>`<option value="${a}">${a} m²</option>`).join('');document.getElementById('checkComparativo').innerHTML=ESPELHOS.map(e=>`<label style="background:#f8fafc;border:1px solid #ddd;padding:10px 12px;border-radius:20px;font-size:13px"><input type="checkbox" value="${e.id}" class="chkComp"> ${e.nome}</label>`).join('')}
+async function carregar(){try{const r=await fetch('espelhos.json');ESPELHOS=await r.json()}catch(e){document.getElementById('tituloTabela').innerText="Erro: coloque espelhos.json na mesma pasta / GitHub Pages. file:// bloqueia o fetch.";return}empId=ESPELHOS[0]?.id||"";montarSelect();filtrar();atualizarComissao()}
+function montarSelect(){const s=document.getElementById('selectEmp');s.innerHTML='';ESPELHOS.forEach(e=>{const o=document.createElement('option');o.value=e.id;o.textContent=`${e.nome} (${e.unidades.length} disp.)`;if(e.id===empId)o.selected=true;s.appendChild(o)});const emp=getEmp();if(!emp)return;document.getElementById('totalEmpHeader').innerText=ESPELHOS.length+" empreendimento(s) cadastrado(s)";document.getElementById('tituloTabela').innerText=emp.nome;document.getElementById('textoVenda').value=emp.textoVenda||'';document.getElementById('fonteEmp').innerText=`Fonte: ${emp.fonte} • Data: ${emp.dataEspelho} • ${emp.endereco||''}`;document.getElementById('sobre').innerText=emp.descricao||'';document.getElementById('lazer').innerText="Lazer: "+(emp.lazer||[]).join(" • ");const areas=[...new Set(emp.unidades.map(u=>String(u.area)))].sort((a,b)=>a-b);document.getElementById('area').innerHTML='<option value="">Todas áreas</option>'+areas.map(a=>`<option value="${a}">${a} m²</option>`).join('');document.getElementById('checkComparativo').innerHTML=ESPELHOS.map(e=>`<label style="background:#f8fafc;border:1px solid #ddd;padding:10px 12px;border-radius:20px;font-size:13px"><input type="checkbox" value="${e.id}" class="chkComp"> ${e.nome}</label>`).join('')}
 function trocarEmp(){empId=document.getElementById('selectEmp').value;montarSelect();filtrar()}
 function stats(e){const disp=e.unidades.length;const vgv=e.unidades.reduce((s,u)=>s+u.preco,0);return {disp,vgv,ticket:disp?vgv/disp:0,menor:disp?Math.min(...e.unidades.map(u=>u.preco)):0,m2m:disp?e.unidades.reduce((s,u)=>s+u.preco/u.area,0)/disp:0,comVaga:e.unidades.filter(u=>u.vg===1).length,pctVend:e.total?((e.aprovadas/e.total)*100):0}}
 function comparar(){const sel=[...document.querySelectorAll('.chkComp:checked')].map(c=>c.value);if(sel.length<2){alert("Marque pelo menos 2");return}const lista=sel.map(id=>ESPELHOS.find(e=>e.id===id));document.getElementById('resultadoComparativo').innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px">${lista.map(e=>{const st=stats(e);return `<div style="border:2px solid #e5e7eb;border-radius:14px;padding:14px"><h3>${e.nome}</h3><p style="font-size:13px;line-height:1.7">Disp: <b>${st.disp}/${e.total}</b><br>% Vendido: <b>${st.pctVend.toFixed(1)}%</b><br>Menor: <b>${fmt(st.menor)}</b><br>Ticket: <b>${fmt(st.ticket)}</b><br>R$/m²: <b>${fmt(st.m2m)}</b><br>Com vaga: <b>${st.comVaga}</b><br>VGV: <b>${fmt(st.vgv)}</b><br>Comissão: <b style="color:#7c3aed">${fmt(st.vgv*COMISSAO)}</b></p></div>`}).join('')}</div>`}
-function render(lista){const emp=getEmp();if(!emp)return;const tb=document.getElementById('tbody');tb.innerHTML='';lista.forEach(u=>{const m2=Math.round(u.preco/u.area);const com=u.preco*COMISSAO;const pill=u.vg===1?'<span class="pill vg">1 VG</span>':'<span class="pill novg">0 VG</span>';const dest=u.destaque?`<span class="pill ${u.vg===1?'scarce':'best'}">${u.destaque}</span>`:'-';tb.innerHTML+=`<tr><td><b>${u.id}</b></td><td>${u.area} m²</td><td>${pill}</td><td><b>${fmt(u.preco)}</b></td><td>${fmt(m2)}</td><td><b style="color:#7c3aed">${fmt(com)}</b></td><td>${dest}</td><td><button class="btn" onclick="simular(${u.id},${u.area},${u.vg},${u.preco})">Simular</button></td></tr>`});const vgv=lista.reduce((s,u)=>s+u.preco,0);const ticket=lista.length?vgv/lista.length:0;const m2m=lista.length?lista.reduce((s,u)=>s+u.preco/u.area,0)/lista.length:0;document.getElementById('count').innerText=lista.length;document.getElementById('kpiQtd').innerText=lista.length;document.getElementById('kpiTotal').innerText=`de ${emp.total}`;document.getElementById('kpiVgv').innerText=fmt(vgv);document.getElementById('kpiTicket').innerText=fmt(ticket);document.getElementById('kpiComissao').innerText=fmt(vgv*COMISSAO);document.getElementById('comissaoFiltrada').innerText=fmt(vgv*COMISSAO);document.getElementById('m2medio').innerText=fmt(m2m);document.getElementById('kpiMin').innerText=lista.length?fmt(Math.min(...lista.map(x=>x.preco))):'-';const st=stats(emp);document.getElementById('kpiVend').innerText=st.pctVend.toFixed(1)+'%';document.getElementById('kpiDispPct').innerText=`Disponível: ${emp.total?((st.disp/emp.total)*100).toFixed(1):0}%`;document.getElementById('funil').innerHTML=`✅ Aprovada <b>${emp.aprovadas}</b> • 🟢 Disponível <b>${st.disp}</b> • 🟡 Pendência <b>${emp.pendencia||0}</b> • Crédito <b>${emp.credito||0}</b> • Devolvido <b>${emp.devolvido||0}</b><br>📩 Leads 30d: <b>${emp.leads30dias||0}</b> • 💰 Vendas 30d: <b>${emp.vendas30dias||0}</b>`;document.getElementById('priorizar').innerHTML=`<b>Menor preço:</b> ${fmt(st.menor)} • <b>Com vaga:</b> ${st.comVaga} • <b>% vendido:</b> ${st.pctVend.toFixed(1)}% • <b>Leads 30d:</b> ${emp.leads30dias||0} com 0 vendas - urgência de ligar hoje.`;document.getElementById('dica').innerText=`${emp.nome}: ${st.disp} disp. • ${st.comVaga} com vaga • A partir de ${fmt(st.menor)}`}
+function render(lista){const emp=getEmp();if(!emp)return;const tb=document.getElementById('tbody');tb.innerHTML='';lista.forEach(u=>{const m2=Math.round(u.preco/u.area);const com=u.preco*COMISSAO;const pill=u.vg===1?'<span class="pill vg">1 VG</span>':'<span class="pill novg">0 VG</span>';const dest=u.destaque?`<span class="pill ${u.vg===1?'scarce':'best'}">${u.destaque}</span>`:'-';tb.innerHTML+=`<tr><td><b>${u.id}</b></td><td>${u.area} m²</td><td>${pill}</td><td><b>${fmt(u.preco)}</b></td><td>${fmt(m2)}</td><td><b style="color:#7c3aed">${fmt(com)}</b></td><td>${dest}</td><td><button class="btn" onclick="simular(${u.id},${u.area},${u.vg},${u.preco})">Simular</button></td></tr>`});const vgv=lista.reduce((s,u)=>s+u.preco,0);const ticket=lista.length?vgv/lista.length:0;const m2m=lista.length?lista.reduce((s,u)=>s+u.preco/u.area,0)/lista.length:0;document.getElementById('count').innerText=lista.length;document.getElementById('kpiQtd').innerText=lista.length;document.getElementById('kpiTotal').innerText=`de ${emp.total}`;document.getElementById('kpiVgv').innerText=fmt(vgv);document.getElementById('kpiTicket').innerText=fmt(ticket);document.getElementById('kpiComissao').innerText=fmt(vgv*COMISSAO);document.getElementById('comissaoFiltrada').innerText=fmt(vgv*COMISSAO);document.getElementById('m2medio').innerText=fmt(m2m);document.getElementById('kpiMin').innerText=lista.length?fmt(Math.min(...lista.map(x=>x.preco))):'-';const st=stats(emp);document.getElementById('kpiVend').innerText=st.pctVend.toFixed(1)+'%';document.getElementById('kpiDispPct').innerText=`Disponível: ${emp.total?((st.disp/emp.total)*100).toFixed(1):0}%`;document.getElementById('funil').innerHTML=`✅ Aprovada <b>${emp.aprovadas}</b> • 🟢 Disponível <b>${st.disp}</b> • 🟡 Pendência <b>${emp.pendencia||0}</b> • Crédito <b>${emp.credito||0}</b> • Devolvido <b>${emp.devolvido||0}</b><br>📩 Leads 30d: <b>${emp.leads30dias||0}</b> • 💰 Vendas 30d: <b>${emp.vendas30dias||0}</b>`;document.getElementById('priorizar').innerHTML=`<b>Menor preço:</b> ${fmt(st.menor)} • <b>Com vaga:</b> ${st.comVaga} • <b>% vendido:</b> ${st.pctVend.toFixed(1)}%`;document.getElementById('dica').innerText=`${emp.nome}: ${st.disp} disp. • ${st.comVaga} com vaga • A partir de ${fmt(st.menor)}`}
 function filtrar(){const emp=getEmp();if(!emp)return;let lista=[...emp.unidades];const b=document.getElementById('busca').value.trim();const a=document.getElementById('area').value;const v=document.getElementById('vg').value;const p=document.getElementById('preco').value;const o=document.getElementById('ordem').value;if(b)lista=lista.filter(u=>String(u.id).includes(b));if(a)lista=lista.filter(u=>String(u.area)===a);if(v!=='')lista=lista.filter(u=>String(u.vg)===v);if(p){const [min,max]=p.split('-').map(Number);lista=lista.filter(u=>u.preco>=min&&u.preco<=max)}if(o==='preco-asc')lista.sort((x,y)=>x.preco-y.preco);if(o==='preco-desc')lista.sort((x,y)=>y.preco-x.preco);if(o==='area-desc')lista.sort((x,y)=>y.area-x.area);if(o==='m2-asc')lista.sort((x,y)=>(x.preco/x.area)-(y.preco/y.area));if(o==='unidade')lista.sort((x,y)=>x.id-y.id);render(lista)}
 function simular(id,area,vg,preco){const emp=getEmp();const t=`${emp.nome} - Unidade ${id} - ${area}m² - ${vg} VG - ${fmt(preco)} - Comissão 2,2% = ${fmt(preco*COMISSAO)} - Simular no Domino`;document.getElementById('textoVenda').value=t;navigator.clipboard.writeText(t);alert('Copiado: '+t)}
 function copiar(){const el=document.getElementById('textoVenda');el.select();navigator.clipboard.writeText(el.value);alert('Texto copiado!')}
