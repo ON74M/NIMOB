@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espelhos | Tibério v7.0</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}body{background:#f1f3f6;padding:16px}.wrap{max-width:1100px;margin:0 auto}header{background:#0b1e3a;color:#fff;border-radius:16px;padding:22px}header h1{font-size:26px}header h1 span{color:#7dd3a8}.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;border:1px solid #e5e7eb}.card h2{font-size:20px}table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;padding:10px;background:#f8fafc}td{padding:10px;border-bottom:1px solid #eee}.btn{background:#0b1e3a;color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block;margin-top:10px}</style>
+</head>
+<body><div class="wrap">
+<header><h1>Espelhos Tibério<br><span>v7.0 — lê espelhos.json</span></h1><p>Para conferir, imprimir ou mandar para outro corretor. Sem dashboard.</p><a class="btn" href="index.html">← Voltar para Dashboard</a></header>
+<div id="lista">Carregando espelhos.json...</div>
+</div>
+<script>
+async function carregar(){
+  try{const r=await fetch('espelhos.json');const dados=await r.json();
+  document.getElementById('lista').innerHTML=dados.map(e=>`
+  <div class="card"><h2>${e.nome} • ${e.codigo||''}</h2>
+  <p>${e.endereco||''} • ${e.fase||''} • Data: ${e.dataEspelho||''} • Fonte: ${e.fonte||''}</p>
+  <p><b>Total:</b> ${e.total} • <b>Disponíveis:</b> ${e.unidades.length} • <b>Aprovadas:</b> ${e.aprovadas} • <b>Leads 30d:</b> ${e.leads30dias||0} • <b>Vendas 30d:</b> ${e.vendas30dias||0}</p>
+  <p>${e.descricao||''}</p>
+  <p><b>Lazer:</b> ${(e.lazer||[]).join(" • ")}</p>
+  <table><thead><tr><th>Unidade</th><th>Área</th><th>VG</th><th>Preço</th><th>Destaque</th></tr></thead>
+  <tbody>${e.unidades.map(u=>`<tr><td>${u.id}</td><td>${u.area} m²</td><td>${u.vg} VG</td><td>R$ ${u.preco.toLocaleString('pt-BR')}</td><td>${u.destaque||'-'}</td></tr>`).join('')}</tbody></table>
+  </div>`).join('');
+  }catch(err){document.getElementById('lista').innerHTML="Erro: coloque espelhos.json na mesma pasta e publique no GitHub Pages. Abrir por file:// bloqueia o fetch."}
+}
+carregar();
+</script></body></html>
