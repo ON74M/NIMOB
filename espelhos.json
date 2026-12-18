@@ -231,7 +231,7 @@
     "tipo": "Vertical",
     "tipologia": "Studios, 1 e 2 dormitórios",
     "faixaAreaDivulgada": "21 a 39 m²",
-    "descricao": "São Paulo não para, e no Trend você fica ligado a tudo o que acontece, acompanhando de perto as principais tendências da cidade e do estilo urbano. O empreendimento une mobilidade, praticidade e conveniência em uma localização privilegiada na Santa Cruz, bem ao lado da Saúde e da Vila Mariana, feito sob medida para acompanhar o seu ritmo. A apenas 350 metros da Estação Santa Cruz, com uma localização estratégica na Rua Tirso Martins, você fica a poucos minutos de três estações e de grandes eixos viários, como as avenidas Domingos de Morais, Paulista e Vergueiro. Essa estrutura facilita seus deslocamentos diários, permitindo otimizar sua rotina e aproveitar melhor o seu tempo. O entorno é repleto de facilidades para o seu dia a dia, reunindo uma ampla variedade de comércios, serviços, renomadas instituições de ensino, restaurantes e opções de lazer. Tudo isso em um bairro que combina a eficiência dos acessos viários com o charme de ruas arborizadas e vibrantes. Dentro do Trend, o conforto e o bem-estar continuam. Nossos ambientes foram planejados para promover a convivência, a funcionalidade e uma experiência de morar leve, moderna e inspiradora.",
+    "descricao": "São Paulo não para, e no Trend você fica ligado a tudo o que acontece, acompanhando de perto as principais tendências da cidade e do estilo urbano. O empreendimento une mobilidade, praticidade e conveniência em uma localização privilegiada na Santa Cruz, bem ao lado da Saúde e da Vila Mariana, feito sob medida para acompanhar seu ritmo. A apenas 350 metros da Estação Santa Cruz, com uma localização estratégica na Rua Tirso Martins, você fica a poucos minutos de três estações e de grandes eixos viários, como as avenidas Domingos de Morais, Paulista e Vergueiro. Essa estrutura facilita seus deslocamentos diários, permitindo otimizar sua rotina e aproveitar melhor seu tempo. O entorno é repleto de facilidades para seu dia a dia, reunindo ampla variedade de comércios, serviços, renomadas instituições de ensino, restaurantes e opções de lazer. Tudo isso em um bairro que combina eficiência dos acessos viários com charme de ruas arborizadas e vibrantes. Dentro do Trend, o conforto e o bem-estar continuam. Nossos ambientes foram planejados para promover convivência, funcionalidade e uma experiência de morar leve, moderna e inspiradora.",
     "observacaoArea": "A unidade 18 aparece no espelho com 49 m², embora a descrição do produto informe faixa de 21 a 39 m². Valor mantido conforme o espelho, sem correção presumida.",
     "observacaoVagas": "As 161 unidades disponíveis listadas neste espelho aparecem com 0 VG.",
     "lazer": [],
@@ -403,14 +403,14 @@
         "area": 24.7,
         "vg": 0,
         "preco": 308000,
-        "destaque": "MENOR PREÇO"
+        "destaque": ""
       },
       {
         "id": 121,
         "area": 24.7,
         "vg": 0,
         "preco": 308000,
-        "destaque": "MENOR PREÇO"
+        "destaque": ""
       },
       {
         "id": 122,
@@ -1377,6 +1377,61 @@
         "vg": 0,
         "preco": 339000,
         "destaque": ""
+      }
+    ],
+    "statusObra": "LANCAMENTO",
+    "progressoObra": "",
+    "seo": {
+      "titulo": "Trend Santa Cruz - Bloco A | Tibério | 161 Unidades",
+      "descricao": "Trend Santa Cruz, Rua Tirso Martins, 80, Santa Cruz, São Paulo. Lançamento, 161 unidades disponíveis. Studios, 1 e 2 dormitórios de 21 a 39 m². A 350 metros da Estação Santa Cruz.",
+      "palavras_chave": [
+        "Trend Santa Cruz",
+        "Trend Santa Cruz Tibério",
+        "apartamento Santa Cruz São Paulo",
+        "lançamento perto do metrô Santa Cruz"
+      ],
+      "slug": "trend-santa-cruz-bloco-a",
+      "bairro": "Santa Cruz",
+      "cidade": "São Paulo",
+      "destaque_seo": "161 UNIDADES - LANÇAMENTO - ENTREGA 10/2029"
+    },
+    "_versao": "8.0",
+    "_documentacao": [
+      {
+        "ordem": 1,
+        "empreendimento": "Hello Santana",
+        "id": "hello-santana-bloco-a",
+        "observacao": "Registro preservado integralmente, incluindo todas as 25 unidades."
+      },
+      {
+        "ordem": 2,
+        "empreendimento": "Trend Santa Cruz",
+        "id": "trend-santa-cruz-bloco-a",
+        "observacao": "Espelho substituído integralmente com TXT lido em 18/12/2026 17:04:24; 161 unidades disponíveis; previsão 10/2029; statusObra LANCAMENTO."
+      },
+      {
+        "ordem": 3,
+        "empreendimento": "Metropolitan Consolação",
+        "id": "metropolitan-consolacao-blocos-a-b",
+        "observacao": "Registro preservado integralmente, incluindo todas as unidades."
+      },
+      {
+        "ordem": 4,
+        "empreendimento": "Sublime Pompeia",
+        "id": "sublime-pompeia-blocos-a-b",
+        "observacao": "Registro preservado integralmente, incluindo todas as 82 unidades."
+      },
+      {
+        "ordem": 5,
+        "empreendimento": "Essence Saúde",
+        "id": "essence-saude-bloco-a",
+        "observacao": "Incluído a partir do TXT de 18/12/2026; 171 unidades disponíveis."
+      },
+      {
+        "ordem": 6,
+        "empreendimento": "Hub Belém",
+        "id": "hub-belem-bloco-a",
+        "observacao": "Incluído a partir do TXT de 18/12/2026; 71 unidades disponíveis; obra 4%."
       }
     ]
   },
@@ -2502,5 +2557,1870 @@
         "destaque": ""
       }
     ]
+  },
+  {
+    "id": "essence-saude-bloco-a",
+    "nome": "Essence Saúde - Bloco A",
+    "codigo": "ES #13",
+    "endereco": "Avenida Afonso Mariano Fagundes, 156, Saúde, São Paulo - SP",
+    "fase": "Lançamento",
+    "total": 342,
+    "aprovadas": 169,
+    "pendencia": 0,
+    "credito": 0,
+    "devolvido": 0,
+    "simulacao": 0,
+    "leads30dias": 120,
+    "vendas30dias": 0,
+    "volumeVendas30diasTexto": "R$ 0,00",
+    "fonte": "ESPELHO_DOMINO",
+    "dataEspelho": "18/12/2026 17:10:24",
+    "link": "https://www.corretorassociadotiberio.com.br/",
+    "statusObra": "LANCAMENTO",
+    "previsaoEntrega": "",
+    "progressoObra": "",
+    "finalidade": "Residencial",
+    "tipo": "Vertical",
+    "tipologia": "Studios, 1 e 2 dormitórios",
+    "faixaAreaDivulgada": "27,13 a 57,78 m²",
+    "descricao": "Na Avenida Afonso Mariano Fagundes, na Saúde, o Essence fica a 500 metros da Estação Saúde da Linha 1-Azul e perto do Aeroporto de Congonhas. O bairro tem ruas planas e arborizadas, boas para caminhar e passear com o pet. Pela Linha Azul, você chega à Vila Mariana e faz conexão com a Linha Verde, rumo à Avenida Paulista. São 342 apartamentos numa torre de 19 andares com três elevadores: studios a partir de 27,13 m², plantas de 1 dormitório com 33,21 e 35,23 m² e de 2 dormitórios de 41,36 a 57,78 m², a maioria com suíte. Parte dos apartamentos tem direito de uso de uma vaga de carro ou de moto, conforme o final e o andar. No térreo ficam coworking com sala de reunião, academia, brinquedoteca, sala de jogos, salão de festas, espaço gourmet, playground, pet spa e lavanderia coletiva. No rooftop do 19º andar, piscina com deck e solário, churrasqueira, salão de festas e praças com vista aberta da cidade.",
+    "observacaoVagas": "Vaga de carro ou de moto para parte das unidades, conforme o final e o andar.",
+    "lazer": [
+      "Lounge coworking",
+      "Meeting room (sala de reunião do coworking)",
+      "Creative lounge",
+      "Stay lounge",
+      "Academia Full Fitness",
+      "Brinquedoteca Playkids",
+      "Sala de jogos Playroom",
+      "Salão de festas Celebrate Party com área de preparo de alimentos",
+      "Espaço gourmet",
+      "Lounge Celebrate",
+      "Playground",
+      "Jardins",
+      "Pet spa",
+      "Lavanderia coletiva",
+      "Espaço reservado para minimercado",
+      "Espaço delivery",
+      "Sky Beauty no 19º andar",
+      "Praça Sky View",
+      "Praça Sky Relax",
+      "Churrasqueira Sky Grill",
+      "Grill lounge",
+      "Pool lounge",
+      "Piscina Sky Pool",
+      "Deck e solário",
+      "Salão de festas Sky Celebrate no 19º andar"
+    ],
+    "statusEspelho": {
+      "disponivel": 171,
+      "emSimulacao": 0,
+      "emissaoPropostaHmpHis2": 0,
+      "aguardandoCertificadoHmpHis2": 0,
+      "emAprovacao": 0,
+      "reservada": 0,
+      "assinada": 0,
+      "protocoladoAnalisePreliminar": 0,
+      "protocoladoDevolvido": 0,
+      "protocoloEmProcessamento": 2,
+      "protocoloComPendencia": 0,
+      "pendenciaCreditoSfh": 0,
+      "aprovada": 169
+    },
+    "unidades": [
+      {
+        "id": 102,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 305000,
+        "destaque": ""
+      },
+      {
+        "id": 103,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 305000,
+        "destaque": ""
+      },
+      {
+        "id": 104,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 305000,
+        "destaque": ""
+      },
+      {
+        "id": 105,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 305000,
+        "destaque": ""
+      },
+      {
+        "id": 106,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 305000,
+        "destaque": ""
+      },
+      {
+        "id": 107,
+        "area": 29.6,
+        "vg": 0,
+        "preco": 323000,
+        "destaque": ""
+      },
+      {
+        "id": 109,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 110,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 111,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 112,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 113,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 114,
+        "area": 29.1,
+        "vg": 0,
+        "preco": 317000,
+        "destaque": ""
+      },
+      {
+        "id": 115,
+        "area": 27.1,
+        "vg": 0,
+        "preco": 296000,
+        "destaque": ""
+      },
+      {
+        "id": 116,
+        "area": 27.1,
+        "vg": 0,
+        "preco": 296000,
+        "destaque": ""
+      },
+      {
+        "id": 117,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 384000,
+        "destaque": ""
+      },
+      {
+        "id": 119,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 120,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 123,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 298000,
+        "destaque": ""
+      },
+      {
+        "id": 126,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 305000,
+        "destaque": ""
+      },
+      {
+        "id": 127,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 305000,
+        "destaque": ""
+      },
+      {
+        "id": 203,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 204,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 205,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 206,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 207,
+        "area": 29.6,
+        "vg": 0,
+        "preco": 328000,
+        "destaque": ""
+      },
+      {
+        "id": 208,
+        "area": 29.6,
+        "vg": 0,
+        "preco": 328000,
+        "destaque": ""
+      },
+      {
+        "id": 209,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 210,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 211,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 212,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 213,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 215,
+        "area": 27.1,
+        "vg": 0,
+        "preco": 300000,
+        "destaque": ""
+      },
+      {
+        "id": 216,
+        "area": 27.1,
+        "vg": 0,
+        "preco": 300000,
+        "destaque": ""
+      },
+      {
+        "id": 226,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 305,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 308,
+        "area": 29.6,
+        "vg": 0,
+        "preco": 328000,
+        "destaque": ""
+      },
+      {
+        "id": 309,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 310,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 311,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 312,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 313,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 314,
+        "area": 29.1,
+        "vg": 0,
+        "preco": 322000,
+        "destaque": ""
+      },
+      {
+        "id": 323,
+        "area": 27.9,
+        "vg": 0,
+        "preco": 309000,
+        "destaque": ""
+      },
+      {
+        "id": 501,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 317000,
+        "destaque": ""
+      },
+      {
+        "id": 502,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 740000,
+        "destaque": ""
+      },
+      {
+        "id": 503,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 740000,
+        "destaque": ""
+      },
+      {
+        "id": 504,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 799000,
+        "destaque": ""
+      },
+      {
+        "id": 505,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 783000,
+        "destaque": ""
+      },
+      {
+        "id": 506,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 719000,
+        "destaque": ""
+      },
+      {
+        "id": 508,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 310000,
+        "destaque": ""
+      },
+      {
+        "id": 509,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 703000,
+        "destaque": ""
+      },
+      {
+        "id": 510,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 368000,
+        "destaque": ""
+      },
+      {
+        "id": 513,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 739000,
+        "destaque": ""
+      },
+      {
+        "id": 514,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 508000,
+        "destaque": ""
+      },
+      {
+        "id": 516,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 754000,
+        "destaque": ""
+      },
+      {
+        "id": 601,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 317000,
+        "destaque": ""
+      },
+      {
+        "id": 602,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 740000,
+        "destaque": ""
+      },
+      {
+        "id": 603,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 740000,
+        "destaque": ""
+      },
+      {
+        "id": 604,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 799000,
+        "destaque": ""
+      },
+      {
+        "id": 608,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 310000,
+        "destaque": ""
+      },
+      {
+        "id": 609,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 703000,
+        "destaque": ""
+      },
+      {
+        "id": 613,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 739000,
+        "destaque": ""
+      },
+      {
+        "id": 702,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 740000,
+        "destaque": ""
+      },
+      {
+        "id": 704,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 799000,
+        "destaque": ""
+      },
+      {
+        "id": 709,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 703000,
+        "destaque": ""
+      },
+      {
+        "id": 714,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 531000,
+        "destaque": ""
+      },
+      {
+        "id": 715,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 537000,
+        "destaque": ""
+      },
+      {
+        "id": 801,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 321000,
+        "destaque": ""
+      },
+      {
+        "id": 802,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 750000,
+        "destaque": ""
+      },
+      {
+        "id": 803,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 750000,
+        "destaque": ""
+      },
+      {
+        "id": 804,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 810000,
+        "destaque": ""
+      },
+      {
+        "id": 805,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 794000,
+        "destaque": ""
+      },
+      {
+        "id": 806,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 729000,
+        "destaque": ""
+      },
+      {
+        "id": 807,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 729000,
+        "destaque": ""
+      },
+      {
+        "id": 808,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 315000,
+        "destaque": ""
+      },
+      {
+        "id": 809,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 713000,
+        "destaque": ""
+      },
+      {
+        "id": 811,
+        "area": 33.2,
+        "vg": 0,
+        "preco": 399000,
+        "destaque": ""
+      },
+      {
+        "id": 812,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 736000,
+        "destaque": ""
+      },
+      {
+        "id": 813,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 750000,
+        "destaque": ""
+      },
+      {
+        "id": 814,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 539000,
+        "destaque": ""
+      },
+      {
+        "id": 815,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 544000,
+        "destaque": ""
+      },
+      {
+        "id": 816,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 764000,
+        "destaque": ""
+      },
+      {
+        "id": 901,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 321000,
+        "destaque": ""
+      },
+      {
+        "id": 904,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 810000,
+        "destaque": ""
+      },
+      {
+        "id": 905,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 794000,
+        "destaque": ""
+      },
+      {
+        "id": 908,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 315000,
+        "destaque": ""
+      },
+      {
+        "id": 914,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 539000,
+        "destaque": ""
+      },
+      {
+        "id": 1001,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 321000,
+        "destaque": ""
+      },
+      {
+        "id": 1005,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 794000,
+        "destaque": ""
+      },
+      {
+        "id": 1008,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 315000,
+        "destaque": ""
+      },
+      {
+        "id": 1014,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 539000,
+        "destaque": ""
+      },
+      {
+        "id": 1015,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 544000,
+        "destaque": ""
+      },
+      {
+        "id": 1101,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 1102,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 760000,
+        "destaque": ""
+      },
+      {
+        "id": 1103,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 760000,
+        "destaque": ""
+      },
+      {
+        "id": 1104,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 821000,
+        "destaque": ""
+      },
+      {
+        "id": 1105,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 805000,
+        "destaque": ""
+      },
+      {
+        "id": 1106,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 739000,
+        "destaque": ""
+      },
+      {
+        "id": 1107,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 739000,
+        "destaque": ""
+      },
+      {
+        "id": 1108,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 337000,
+        "destaque": ""
+      },
+      {
+        "id": 1109,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 722000,
+        "destaque": ""
+      },
+      {
+        "id": 1110,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 379000,
+        "destaque": ""
+      },
+      {
+        "id": 1112,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 746000,
+        "destaque": ""
+      },
+      {
+        "id": 1113,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 760000,
+        "destaque": ""
+      },
+      {
+        "id": 1114,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 547000,
+        "destaque": ""
+      },
+      {
+        "id": 1115,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 552000,
+        "destaque": ""
+      },
+      {
+        "id": 1116,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 775000,
+        "destaque": ""
+      },
+      {
+        "id": 1201,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 1202,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 760000,
+        "destaque": ""
+      },
+      {
+        "id": 1203,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 760000,
+        "destaque": ""
+      },
+      {
+        "id": 1205,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 805000,
+        "destaque": ""
+      },
+      {
+        "id": 1206,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 739000,
+        "destaque": ""
+      },
+      {
+        "id": 1208,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 337000,
+        "destaque": ""
+      },
+      {
+        "id": 1212,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 746000,
+        "destaque": ""
+      },
+      {
+        "id": 1213,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 760000,
+        "destaque": ""
+      },
+      {
+        "id": 1215,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 552000,
+        "destaque": ""
+      },
+      {
+        "id": 1216,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 775000,
+        "destaque": ""
+      },
+      {
+        "id": 1401,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 348000,
+        "destaque": ""
+      },
+      {
+        "id": 1402,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1403,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1404,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 831000,
+        "destaque": ""
+      },
+      {
+        "id": 1405,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 816000,
+        "destaque": ""
+      },
+      {
+        "id": 1406,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 748000,
+        "destaque": ""
+      },
+      {
+        "id": 1407,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 748000,
+        "destaque": ""
+      },
+      {
+        "id": 1408,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 342000,
+        "destaque": ""
+      },
+      {
+        "id": 1409,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 732000,
+        "destaque": ""
+      },
+      {
+        "id": 1410,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 384000,
+        "destaque": ""
+      },
+      {
+        "id": 1411,
+        "area": 33.2,
+        "vg": 0,
+        "preco": 425000,
+        "destaque": ""
+      },
+      {
+        "id": 1412,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 756000,
+        "destaque": ""
+      },
+      {
+        "id": 1413,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1414,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 555000,
+        "destaque": ""
+      },
+      {
+        "id": 1415,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 560000,
+        "destaque": ""
+      },
+      {
+        "id": 1416,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 785000,
+        "destaque": ""
+      },
+      {
+        "id": 1501,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 348000,
+        "destaque": ""
+      },
+      {
+        "id": 1502,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1503,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1504,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 831000,
+        "destaque": ""
+      },
+      {
+        "id": 1505,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 816000,
+        "destaque": ""
+      },
+      {
+        "id": 1506,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 748000,
+        "destaque": ""
+      },
+      {
+        "id": 1507,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 748000,
+        "destaque": ""
+      },
+      {
+        "id": 1508,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 342000,
+        "destaque": ""
+      },
+      {
+        "id": 1509,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 732000,
+        "destaque": ""
+      },
+      {
+        "id": 1510,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 384000,
+        "destaque": ""
+      },
+      {
+        "id": 1511,
+        "area": 33.2,
+        "vg": 0,
+        "preco": 425000,
+        "destaque": ""
+      },
+      {
+        "id": 1512,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 756000,
+        "destaque": ""
+      },
+      {
+        "id": 1513,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1515,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 560000,
+        "destaque": ""
+      },
+      {
+        "id": 1516,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 785000,
+        "destaque": ""
+      },
+      {
+        "id": 1601,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 348000,
+        "destaque": ""
+      },
+      {
+        "id": 1602,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1604,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 831000,
+        "destaque": ""
+      },
+      {
+        "id": 1605,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 816000,
+        "destaque": ""
+      },
+      {
+        "id": 1606,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 748000,
+        "destaque": ""
+      },
+      {
+        "id": 1607,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 748000,
+        "destaque": ""
+      },
+      {
+        "id": 1608,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 342000,
+        "destaque": ""
+      },
+      {
+        "id": 1609,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 732000,
+        "destaque": ""
+      },
+      {
+        "id": 1610,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 384000,
+        "destaque": ""
+      },
+      {
+        "id": 1611,
+        "area": 33.2,
+        "vg": 0,
+        "preco": 425000,
+        "destaque": ""
+      },
+      {
+        "id": 1612,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 756000,
+        "destaque": ""
+      },
+      {
+        "id": 1613,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1615,
+        "area": 41.4,
+        "vg": 0,
+        "preco": 560000,
+        "destaque": ""
+      },
+      {
+        "id": 1616,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 785000,
+        "destaque": ""
+      },
+      {
+        "id": 1701,
+        "area": 28.2,
+        "vg": 0,
+        "preco": 348000,
+        "destaque": ""
+      },
+      {
+        "id": 1702,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1704,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 831000,
+        "destaque": ""
+      },
+      {
+        "id": 1705,
+        "area": 57.8,
+        "vg": 1,
+        "preco": 816000,
+        "destaque": ""
+      },
+      {
+        "id": 1707,
+        "area": 53.1,
+        "vg": 1,
+        "preco": 748000,
+        "destaque": ""
+      },
+      {
+        "id": 1708,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 342000,
+        "destaque": ""
+      },
+      {
+        "id": 1709,
+        "area": 51.8,
+        "vg": 1,
+        "preco": 732000,
+        "destaque": ""
+      },
+      {
+        "id": 1713,
+        "area": 54.2,
+        "vg": 1,
+        "preco": 770000,
+        "destaque": ""
+      },
+      {
+        "id": 1716,
+        "area": 54.8,
+        "vg": 1,
+        "preco": 785000,
+        "destaque": ""
+      }
+    ],
+    "seo": {
+      "titulo": "Essence Saúde - Bloco A | Tibério | 171 Unidades | A partir de R$ 296.000",
+      "descricao": "Essence Saúde, Saúde, São Paulo. Lançamento, 171 unidades disponíveis. Studios, 1 e 2 dorms de 27,13 a 57,78 m², a partir de R$ 296.000, 82 com vaga. Simule no Domino.",
+      "palavras_chave": [
+        "Essence Saúde",
+        "Essence Saúde Tibério",
+        "apartamento Saúde São Paulo",
+        "apartamento 296 mil Saúde"
+      ],
+      "slug": "essence-saude-bloco-a",
+      "bairro": "Saúde",
+      "cidade": "São Paulo",
+      "destaque_seo": "171 UNIDADES - LANÇAMENTO - A PARTIR DE R$ 296.000"
+    }
+  },
+  {
+    "id": "hub-belem-bloco-a",
+    "nome": "Hub Belém - Bloco A",
+    "codigo": "HB #12",
+    "endereco": "Rua Herval, 344, Belém, São Paulo - SP",
+    "fase": "Lançamento",
+    "total": 237,
+    "aprovadas": 165,
+    "pendencia": 0,
+    "credito": 0,
+    "devolvido": 0,
+    "simulacao": 0,
+    "leads30dias": 115,
+    "vendas30dias": 0,
+    "volumeVendas30diasTexto": "R$ 0,00",
+    "fonte": "ESPELHO_DOMINO",
+    "dataEspelho": "18/12/2026 17:44:46",
+    "link": "https://www.corretorassociadotiberio.com.br/",
+    "statusObra": "LANCAMENTO",
+    "previsaoEntrega": "",
+    "progressoObra": 4,
+    "finalidade": "Residencial",
+    "tipo": "Vertical",
+    "tipologia": "Studios, 1, 2 e 3 dormitórios",
+    "faixaAreaDivulgada": "24,06 a 62,64 m²",
+    "descricao": "Na Rua Herval, 344, no Belém, o Hub Belém fica a 150 metros da Estação Belém, cerca de 2 minutos a pé. O bairro liga a Mooca ao Tatuapé, com acesso rápido à Radial Leste e à Avenida Salim Farah Maluf. Por perto estão o Colégio Ranieri, o Hospital Cema, o Sam's Club, os shoppings Metrô Tatuapé e Boulevard Tatuapé, o Parque do Belém e o Sesc Belenzinho. Em torre única e residencial, são 237 apartamentos: studios, 1, 2 e 3 dormitórios, de 24,06 a 62,64 m², com terraço. Parte das unidades de 2 e 3 dormitórios tem vaga de carro. O lazer ocupa o térreo e o rooftop do 22º andar. No alto, Sky Pool com deck, Pool House, Sky Grill, Pit Fire e Sky Lounge. No térreo, coworking, academia interna e externa, salão de festas, espaço gourmet, spa, brinquedoteca, playground, pet place e pet spa.",
+    "observacaoVagas": "Carro em parte dos apartamentos de 2 e 3 dormitórios; moto em 6 unidades.",
+    "lazer": [
+      "Sky Pool com deck e pergolado no 22º andar",
+      "Pool House com churrasqueira",
+      "Pool Lounge",
+      "Sky Grill",
+      "Grill Lounge",
+      "Pit Fire",
+      "Sky Lounge",
+      "Play Room (salão de jogos)",
+      "Lounge de recepção",
+      "Coworking",
+      "Academia interna",
+      "Academia externa",
+      "Salão de festas com copa",
+      "Espaço gourmet",
+      "Spa",
+      "Beauty center",
+      "Brinquedoteca",
+      "Playground",
+      "Pet place",
+      "Pet spa",
+      "Garden e jardim",
+      "Espaço para mini market",
+      "Espaço delivery para encomendas",
+      "Lavanderia coletiva"
+    ],
+    "statusEspelho": {
+      "disponivel": 71,
+      "emSimulacao": 0,
+      "emissaoPropostaHmpHis2": 0,
+      "aguardandoCertificadoHmpHis2": 0,
+      "emAprovacao": 0,
+      "reservada": 1,
+      "assinada": 0,
+      "protocoladoAnalisePreliminar": 0,
+      "protocoladoDevolvido": 0,
+      "protocoloEmProcessamento": 0,
+      "protocoloComPendencia": 0,
+      "pendenciaCreditoSfh": 0,
+      "aprovada": 165
+    },
+    "unidades": [
+      {
+        "id": 104,
+        "area": 29.0,
+        "vg": 0,
+        "preco": 327000,
+        "destaque": ""
+      },
+      {
+        "id": 106,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 310000,
+        "destaque": ""
+      },
+      {
+        "id": 107,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 347000,
+        "destaque": ""
+      },
+      {
+        "id": 108,
+        "area": 35.1,
+        "vg": 0,
+        "preco": 377000,
+        "destaque": ""
+      },
+      {
+        "id": 109,
+        "area": 33.0,
+        "vg": 0,
+        "preco": 354000,
+        "destaque": ""
+      },
+      {
+        "id": 112,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 331000,
+        "destaque": ""
+      },
+      {
+        "id": 113,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 308000,
+        "destaque": ""
+      },
+      {
+        "id": 114,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 308000,
+        "destaque": ""
+      },
+      {
+        "id": 115,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 331000,
+        "destaque": ""
+      },
+      {
+        "id": 205,
+        "area": 27.6,
+        "vg": 0,
+        "preco": 315000,
+        "destaque": ""
+      },
+      {
+        "id": 207,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 352000,
+        "destaque": ""
+      },
+      {
+        "id": 208,
+        "area": 35.1,
+        "vg": 0,
+        "preco": 382000,
+        "destaque": ""
+      },
+      {
+        "id": 212,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 336000,
+        "destaque": ""
+      },
+      {
+        "id": 213,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 214,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 215,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 336000,
+        "destaque": ""
+      },
+      {
+        "id": 307,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 352000,
+        "destaque": ""
+      },
+      {
+        "id": 308,
+        "area": 35.1,
+        "vg": 0,
+        "preco": 382000,
+        "destaque": ""
+      },
+      {
+        "id": 309,
+        "area": 33.0,
+        "vg": 0,
+        "preco": 360000,
+        "destaque": ""
+      },
+      {
+        "id": 313,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 314,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 315,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 336000,
+        "destaque": ""
+      },
+      {
+        "id": 407,
+        "area": 31.4,
+        "vg": 0,
+        "preco": 352000,
+        "destaque": ""
+      },
+      {
+        "id": 408,
+        "area": 35.1,
+        "vg": 0,
+        "preco": 382000,
+        "destaque": ""
+      },
+      {
+        "id": 412,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 336000,
+        "destaque": ""
+      },
+      {
+        "id": 413,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 414,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 415,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 336000,
+        "destaque": ""
+      },
+      {
+        "id": 512,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 336000,
+        "destaque": ""
+      },
+      {
+        "id": 513,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 514,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 313000,
+        "destaque": ""
+      },
+      {
+        "id": 515,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 336000,
+        "destaque": ""
+      },
+      {
+        "id": 608,
+        "area": 35.1,
+        "vg": 0,
+        "preco": 396000,
+        "destaque": ""
+      },
+      {
+        "id": 609,
+        "area": 33.0,
+        "vg": 0,
+        "preco": 372000,
+        "destaque": ""
+      },
+      {
+        "id": 612,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 341000,
+        "destaque": ""
+      },
+      {
+        "id": 613,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 324000,
+        "destaque": ""
+      },
+      {
+        "id": 614,
+        "area": 26.9,
+        "vg": 0,
+        "preco": 324000,
+        "destaque": ""
+      },
+      {
+        "id": 615,
+        "area": 31.1,
+        "vg": 0,
+        "preco": 341000,
+        "destaque": ""
+      },
+      {
+        "id": 703,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 713000,
+        "destaque": ""
+      },
+      {
+        "id": 807,
+        "area": 45.3,
+        "vg": 0,
+        "preco": 525000,
+        "destaque": ""
+      },
+      {
+        "id": 907,
+        "area": 45.3,
+        "vg": 0,
+        "preco": 525000,
+        "destaque": ""
+      },
+      {
+        "id": 1002,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 819000,
+        "destaque": ""
+      },
+      {
+        "id": 1003,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 722000,
+        "destaque": ""
+      },
+      {
+        "id": 1004,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 819000,
+        "destaque": ""
+      },
+      {
+        "id": 1007,
+        "area": 45.3,
+        "vg": 0,
+        "preco": 525000,
+        "destaque": ""
+      },
+      {
+        "id": 1008,
+        "area": 45.3,
+        "vg": 0,
+        "preco": 520000,
+        "destaque": ""
+      },
+      {
+        "id": 1104,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 819000,
+        "destaque": ""
+      },
+      {
+        "id": 1301,
+        "area": 44.6,
+        "vg": 1,
+        "preco": 599000,
+        "destaque": ""
+      },
+      {
+        "id": 1302,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 830000,
+        "destaque": ""
+      },
+      {
+        "id": 1303,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 732000,
+        "destaque": ""
+      },
+      {
+        "id": 1304,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 830000,
+        "destaque": ""
+      },
+      {
+        "id": 1403,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 732000,
+        "destaque": ""
+      },
+      {
+        "id": 1404,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 830000,
+        "destaque": ""
+      },
+      {
+        "id": 1601,
+        "area": 44.6,
+        "vg": 1,
+        "preco": 607000,
+        "destaque": ""
+      },
+      {
+        "id": 1602,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 1603,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 741000,
+        "destaque": ""
+      },
+      {
+        "id": 1604,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 1701,
+        "area": 44.6,
+        "vg": 1,
+        "preco": 607000,
+        "destaque": ""
+      },
+      {
+        "id": 1702,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 1703,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 741000,
+        "destaque": ""
+      },
+      {
+        "id": 1704,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 1802,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 1803,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 741000,
+        "destaque": ""
+      },
+      {
+        "id": 1804,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 1901,
+        "area": 44.6,
+        "vg": 1,
+        "preco": 607000,
+        "destaque": ""
+      },
+      {
+        "id": 1902,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 1903,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 741000,
+        "destaque": ""
+      },
+      {
+        "id": 2001,
+        "area": 44.6,
+        "vg": 1,
+        "preco": 607000,
+        "destaque": ""
+      },
+      {
+        "id": 2002,
+        "area": 62.6,
+        "vg": 1,
+        "preco": 841000,
+        "destaque": ""
+      },
+      {
+        "id": 2003,
+        "area": 54.3,
+        "vg": 1,
+        "preco": 741000,
+        "destaque": ""
+      },
+      {
+        "id": 2009,
+        "area": 40.1,
+        "vg": 0,
+        "preco": 460000,
+        "destaque": ""
+      }
+    ],
+    "seo": {
+      "titulo": "Hub Belém - Bloco A | Tibério | 71 Unidades | A partir de R$ 308.000",
+      "descricao": "Hub Belém, Belém, São Paulo. Lançamento, 71 unidades, obra 4%. Studios, 1, 2 e 3 dorms de 24,06 a 62,64 m², a partir de R$ 308.000, 28 com vaga. A 150m da Estação Belém.",
+      "palavras_chave": [
+        "Hub Belém",
+        "Hub Belém Tibério",
+        "apartamento Belém São Paulo",
+        "apartamento perto metrô Belém"
+      ],
+      "slug": "hub-belem-bloco-a",
+      "bairro": "Belém",
+      "cidade": "São Paulo",
+      "destaque_seo": "71 UNIDADES - LANÇAMENTO - OBRA 4% - A 150M DO METRÔ"
+    }
   }
 ]
