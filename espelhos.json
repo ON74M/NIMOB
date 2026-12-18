@@ -17,34 +17,1367 @@
     "dataEspelho": "18/12/2026 14:35:38",
     "link": "https://www.corretorassociadotiberio.com.br/",
     "descricao": "Rua Conselheiro Moreira de Barros, 1773, esquina com Rua José Leite de Almeida. Av. Eng. Caetano Álvares e ciclofaixa a 250m, ponto de ônibus a 60m, Terminal e Metrô Santana a 10 min de carro. Extra a 350m, Santana Parque Shopping a 850m.",
-    "lazer": ["Piscina adulto", "Piscina infantil", "Deck molhado", "Solário", "Espaço fit", "Playground", "Salão de festas", "Churrasqueira", "Pet Place", "Bicicletário"],
+    "lazer": [
+      "Piscina adulto",
+      "Piscina infantil",
+      "Deck molhado",
+      "Solário",
+      "Espaço fit",
+      "Playground",
+      "Salão de festas",
+      "Churrasqueira",
+      "Pet Place",
+      "Bicicletário"
+    ],
     "textoVenda": "🏠 HELLO SANTANA - ÚLTIMAS 25 UNIDADES (84% VENDIDO) - Pronto para morar - A partir de R$ 296.000 - 27,7m² a 41m² - Só 3 com vaga - Simule agora no Domino!",
     "unidades": [
-      {"id": 101, "area": 27.7, "vg": 0, "preco": 297000, "destaque": ""},
-      {"id": 107, "area": 27.7, "vg": 0, "preco": 296000, "destaque": "MENOR PREÇO"},
-      {"id": 110, "area": 41.0, "vg": 0, "preco": 399000, "destaque": ""},
-      {"id": 111, "area": 40.8, "vg": 0, "preco": 398000, "destaque": ""},
-      {"id": 211, "area": 40.8, "vg": 0, "preco": 398000, "destaque": ""},
-      {"id": 301, "area": 27.7, "vg": 0, "preco": 297000, "destaque": ""},
-      {"id": 310, "area": 41.0, "vg": 0, "preco": 399000, "destaque": ""},
-      {"id": 401, "area": 27.7, "vg": 0, "preco": 297000, "destaque": ""},
-      {"id": 501, "area": 27.7, "vg": 0, "preco": 297000, "destaque": ""},
-      {"id": 508, "area": 40.6, "vg": 0, "preco": 396000, "destaque": ""},
-      {"id": 603, "area": 39.7, "vg": 0, "preco": 391000, "destaque": "MELHOR CUSTO-BENEFÍCIO"},
-      {"id": 604, "area": 40.6, "vg": 0, "preco": 396000, "destaque": ""},
-      {"id": 607, "area": 27.7, "vg": 0, "preco": 296000, "destaque": "MENOR PREÇO"},
-      {"id": 611, "area": 40.8, "vg": 0, "preco": 398000, "destaque": ""},
-      {"id": 612, "area": 39.8, "vg": 0, "preco": 391000, "destaque": "MELHOR CUSTO-BENEFÍCIO"},
-      {"id": 705, "area": 40.7, "vg": 0, "preco": 422200, "destaque": ""},
-      {"id": 808, "area": 40.6, "vg": 0, "preco": 396000, "destaque": ""},
-      {"id": 809, "area": 36.7, "vg": 0, "preco": 380800, "destaque": ""},
-      {"id": 907, "area": 27.7, "vg": 0, "preco": 296000, "destaque": "MENOR PREÇO"},
-      {"id": 1008, "area": 40.6, "vg": 1, "preco": 487600, "destaque": "ÚLTIMA COM VAGA"},
-      {"id": 1009, "area": 36.7, "vg": 1, "preco": 446200, "destaque": "ÚLTIMA COM VAGA"},
-      {"id": 1107, "area": 27.7, "vg": 0, "preco": 296200, "destaque": ""},
-      {"id": 1301, "area": 27.7, "vg": 0, "preco": 300800, "destaque": ""},
-      {"id": 1307, "area": 27.7, "vg": 0, "preco": 299900, "destaque": ""},
-      {"id": 1412, "area": 39.8, "vg": 1, "preco": 491200, "destaque": "ÚLTIMA COM VAGA"}
+      {
+        "id": 101,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 297000,
+        "destaque": ""
+      },
+      {
+        "id": 107,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 296000,
+        "destaque": "MENOR PREÇO"
+      },
+      {
+        "id": 110,
+        "area": 41.0,
+        "vg": 0,
+        "preco": 399000,
+        "destaque": ""
+      },
+      {
+        "id": 111,
+        "area": 40.8,
+        "vg": 0,
+        "preco": 398000,
+        "destaque": ""
+      },
+      {
+        "id": 211,
+        "area": 40.8,
+        "vg": 0,
+        "preco": 398000,
+        "destaque": ""
+      },
+      {
+        "id": 301,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 297000,
+        "destaque": ""
+      },
+      {
+        "id": 310,
+        "area": 41.0,
+        "vg": 0,
+        "preco": 399000,
+        "destaque": ""
+      },
+      {
+        "id": 401,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 297000,
+        "destaque": ""
+      },
+      {
+        "id": 501,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 297000,
+        "destaque": ""
+      },
+      {
+        "id": 508,
+        "area": 40.6,
+        "vg": 0,
+        "preco": 396000,
+        "destaque": ""
+      },
+      {
+        "id": 603,
+        "area": 39.7,
+        "vg": 0,
+        "preco": 391000,
+        "destaque": "MELHOR CUSTO-BENEFÍCIO"
+      },
+      {
+        "id": 604,
+        "area": 40.6,
+        "vg": 0,
+        "preco": 396000,
+        "destaque": ""
+      },
+      {
+        "id": 607,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 296000,
+        "destaque": "MENOR PREÇO"
+      },
+      {
+        "id": 611,
+        "area": 40.8,
+        "vg": 0,
+        "preco": 398000,
+        "destaque": ""
+      },
+      {
+        "id": 612,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 391000,
+        "destaque": "MELHOR CUSTO-BENEFÍCIO"
+      },
+      {
+        "id": 705,
+        "area": 40.7,
+        "vg": 0,
+        "preco": 422200,
+        "destaque": ""
+      },
+      {
+        "id": 808,
+        "area": 40.6,
+        "vg": 0,
+        "preco": 396000,
+        "destaque": ""
+      },
+      {
+        "id": 809,
+        "area": 36.7,
+        "vg": 0,
+        "preco": 380800,
+        "destaque": ""
+      },
+      {
+        "id": 907,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 296000,
+        "destaque": "MENOR PREÇO"
+      },
+      {
+        "id": 1008,
+        "area": 40.6,
+        "vg": 1,
+        "preco": 487600,
+        "destaque": "ÚLTIMA COM VAGA"
+      },
+      {
+        "id": 1009,
+        "area": 36.7,
+        "vg": 1,
+        "preco": 446200,
+        "destaque": "ÚLTIMA COM VAGA"
+      },
+      {
+        "id": 1107,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 296200,
+        "destaque": ""
+      },
+      {
+        "id": 1301,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 300800,
+        "destaque": ""
+      },
+      {
+        "id": 1307,
+        "area": 27.7,
+        "vg": 0,
+        "preco": 299900,
+        "destaque": ""
+      },
+      {
+        "id": 1412,
+        "area": 39.8,
+        "vg": 1,
+        "preco": 491200,
+        "destaque": "ÚLTIMA COM VAGA"
+      }
+    ]
+  },
+  {
+    "id": "trend-santa-cruz-bloco-a",
+    "nome": "Trend Santa Cruz - Bloco A",
+    "codigo": "TSC #83",
+    "endereco": "Rua Tirso Martins, 80, Santa Cruz, São Paulo - SP, CEP 04120-050",
+    "fase": "Lançamento",
+    "total": 282,
+    "aprovadas": 103,
+    "pendencia": 1,
+    "credito": 0,
+    "devolvido": 4,
+    "simulacao": 2,
+    "leads30dias": 34,
+    "vendas30dias": 7,
+    "volumeVendas30diasTexto": "R$ 3,0 mi",
+    "fonte": "ESPELHO_DOMINO",
+    "statusValor": "ESPELHO_DOMINO",
+    "dataEspelho": "18/12/2026 17:04:24",
+    "previsaoEntrega": "10/2029",
+    "finalidade": "Residencial",
+    "tipo": "Vertical",
+    "tipologia": "Studios, 1 e 2 dormitórios",
+    "faixaAreaDivulgada": "21 a 39 m²",
+    "descricao": "São Paulo não para, e no Trend você fica ligado a tudo o que acontece, acompanhando de perto as principais tendências da cidade e do estilo urbano. O empreendimento une mobilidade, praticidade e conveniência em uma localização privilegiada na Santa Cruz, bem ao lado da Saúde e da Vila Mariana, feito sob medida para acompanhar o seu ritmo. A apenas 350 metros da Estação Santa Cruz, com uma localização estratégica na Rua Tirso Martins, você fica a poucos minutos de três estações e de grandes eixos viários, como as avenidas Domingos de Morais, Paulista e Vergueiro. Essa estrutura facilita seus deslocamentos diários, permitindo otimizar sua rotina e aproveitar melhor o seu tempo. O entorno é repleto de facilidades para o seu dia a dia, reunindo uma ampla variedade de comércios, serviços, renomadas instituições de ensino, restaurantes e opções de lazer. Tudo isso em um bairro que combina a eficiência dos acessos viários com o charme de ruas arborizadas e vibrantes. Dentro do Trend, o conforto e o bem-estar continuam. Nossos ambientes foram planejados para promover a convivência, a funcionalidade e uma experiência de morar leve, moderna e inspiradora.",
+    "observacaoArea": "A unidade 18 aparece no espelho com 49 m², embora a descrição do produto informe faixa de 21 a 39 m². Valor mantido conforme o espelho, sem correção presumida.",
+    "observacaoVagas": "As 161 unidades disponíveis listadas neste espelho aparecem com 0 VG.",
+    "lazer": [],
+    "statusEspelho": {
+      "disponivel": 161,
+      "emSimulacao": 2,
+      "emissaoPropostaHmpHis2": 0,
+      "aguardandoCertificadoHmpHis2": 0,
+      "emAprovacao": 1,
+      "reservada": 2,
+      "assinada": 0,
+      "protocoladoAnalisePreliminar": 0,
+      "protocoladoDevolvido": 4,
+      "protocoloEmProcessamento": 8,
+      "protocoloComPendencia": 1,
+      "pendenciaCreditoSfh": 0,
+      "aprovada": 103
+    },
+    "unidades": [
+      {
+        "id": 18,
+        "area": 49.0,
+        "vg": 0,
+        "preco": 485000,
+        "destaque": ""
+      },
+      {
+        "id": 20,
+        "area": 28.8,
+        "vg": 0,
+        "preco": 316000,
+        "destaque": ""
+      },
+      {
+        "id": 21,
+        "area": 28.8,
+        "vg": 0,
+        "preco": 316000,
+        "destaque": ""
+      },
+      {
+        "id": 22,
+        "area": 29.2,
+        "vg": 0,
+        "preco": 322000,
+        "destaque": ""
+      },
+      {
+        "id": 23,
+        "area": 29.3,
+        "vg": 0,
+        "preco": 327000,
+        "destaque": ""
+      },
+      {
+        "id": 25,
+        "area": 40.1,
+        "vg": 0,
+        "preco": 411000,
+        "destaque": ""
+      },
+      {
+        "id": 27,
+        "area": 29.2,
+        "vg": 0,
+        "preco": 322000,
+        "destaque": ""
+      },
+      {
+        "id": 28,
+        "area": 28.8,
+        "vg": 0,
+        "preco": 316000,
+        "destaque": ""
+      },
+      {
+        "id": 29,
+        "area": 28.8,
+        "vg": 0,
+        "preco": 316000,
+        "destaque": ""
+      },
+      {
+        "id": 106,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 333000,
+        "destaque": ""
+      },
+      {
+        "id": 107,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 320000,
+        "destaque": ""
+      },
+      {
+        "id": 108,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 321000,
+        "destaque": ""
+      },
+      {
+        "id": 109,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 110,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 111,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 321000,
+        "destaque": ""
+      },
+      {
+        "id": 113,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 320000,
+        "destaque": ""
+      },
+      {
+        "id": 114,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 320000,
+        "destaque": ""
+      },
+      {
+        "id": 115,
+        "area": 30.8,
+        "vg": 0,
+        "preco": 374000,
+        "destaque": ""
+      },
+      {
+        "id": 116,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 464000,
+        "destaque": ""
+      },
+      {
+        "id": 118,
+        "area": 39.6,
+        "vg": 0,
+        "preco": 461000,
+        "destaque": ""
+      },
+      {
+        "id": 119,
+        "area": 33.1,
+        "vg": 0,
+        "preco": 396000,
+        "destaque": ""
+      },
+      {
+        "id": 120,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 308000,
+        "destaque": "MENOR PREÇO"
+      },
+      {
+        "id": 121,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 308000,
+        "destaque": "MENOR PREÇO"
+      },
+      {
+        "id": 122,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 314000,
+        "destaque": ""
+      },
+      {
+        "id": 123,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 314000,
+        "destaque": ""
+      },
+      {
+        "id": 124,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 390000,
+        "destaque": ""
+      },
+      {
+        "id": 125,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 390000,
+        "destaque": ""
+      },
+      {
+        "id": 126,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 314000,
+        "destaque": ""
+      },
+      {
+        "id": 127,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 314000,
+        "destaque": ""
+      },
+      {
+        "id": 128,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 321000,
+        "destaque": ""
+      },
+      {
+        "id": 129,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 321000,
+        "destaque": ""
+      },
+      {
+        "id": 130,
+        "area": 25.6,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 131,
+        "area": 24.6,
+        "vg": 0,
+        "preco": 320000,
+        "destaque": ""
+      },
+      {
+        "id": 132,
+        "area": 24.6,
+        "vg": 0,
+        "preco": 320000,
+        "destaque": ""
+      },
+      {
+        "id": 202,
+        "area": 36.7,
+        "vg": 0,
+        "preco": 484000,
+        "destaque": ""
+      },
+      {
+        "id": 203,
+        "area": 28.0,
+        "vg": 0,
+        "preco": 363000,
+        "destaque": ""
+      },
+      {
+        "id": 204,
+        "area": 25.6,
+        "vg": 0,
+        "preco": 344000,
+        "destaque": ""
+      },
+      {
+        "id": 205,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 211,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 339000,
+        "destaque": ""
+      },
+      {
+        "id": 212,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 215,
+        "area": 30.8,
+        "vg": 0,
+        "preco": 414000,
+        "destaque": ""
+      },
+      {
+        "id": 216,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 524000,
+        "destaque": ""
+      },
+      {
+        "id": 217,
+        "area": 29.6,
+        "vg": 0,
+        "preco": 390000,
+        "destaque": ""
+      },
+      {
+        "id": 218,
+        "area": 39.6,
+        "vg": 0,
+        "preco": 522000,
+        "destaque": ""
+      },
+      {
+        "id": 219,
+        "area": 33.1,
+        "vg": 0,
+        "preco": 436000,
+        "destaque": ""
+      },
+      {
+        "id": 220,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 221,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 222,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 223,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 224,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 441000,
+        "destaque": ""
+      },
+      {
+        "id": 225,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 441000,
+        "destaque": ""
+      },
+      {
+        "id": 226,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 227,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 228,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 229,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 231,
+        "area": 24.6,
+        "vg": 0,
+        "preco": 324000,
+        "destaque": ""
+      },
+      {
+        "id": 232,
+        "area": 24.6,
+        "vg": 0,
+        "preco": 324000,
+        "destaque": ""
+      },
+      {
+        "id": 302,
+        "area": 36.7,
+        "vg": 0,
+        "preco": 484000,
+        "destaque": ""
+      },
+      {
+        "id": 303,
+        "area": 35.0,
+        "vg": 0,
+        "preco": 461000,
+        "destaque": ""
+      },
+      {
+        "id": 304,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 341000,
+        "destaque": ""
+      },
+      {
+        "id": 305,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 306,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 307,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 309,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 383000,
+        "destaque": ""
+      },
+      {
+        "id": 310,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 383000,
+        "destaque": ""
+      },
+      {
+        "id": 316,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 524000,
+        "destaque": ""
+      },
+      {
+        "id": 317,
+        "area": 29.6,
+        "vg": 0,
+        "preco": 390000,
+        "destaque": ""
+      },
+      {
+        "id": 319,
+        "area": 33.1,
+        "vg": 0,
+        "preco": 436000,
+        "destaque": ""
+      },
+      {
+        "id": 320,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 321,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 322,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 323,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 324,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 441000,
+        "destaque": ""
+      },
+      {
+        "id": 325,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 441000,
+        "destaque": ""
+      },
+      {
+        "id": 326,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 327,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 328,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 329,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 330,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 334000,
+        "destaque": ""
+      },
+      {
+        "id": 401,
+        "area": 35.0,
+        "vg": 0,
+        "preco": 461000,
+        "destaque": ""
+      },
+      {
+        "id": 403,
+        "area": 35.0,
+        "vg": 0,
+        "preco": 461000,
+        "destaque": ""
+      },
+      {
+        "id": 404,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 341000,
+        "destaque": ""
+      },
+      {
+        "id": 405,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 407,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 409,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 383000,
+        "destaque": ""
+      },
+      {
+        "id": 410,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 383000,
+        "destaque": ""
+      },
+      {
+        "id": 411,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 339000,
+        "destaque": ""
+      },
+      {
+        "id": 412,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 413,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 338000,
+        "destaque": ""
+      },
+      {
+        "id": 415,
+        "area": 30.8,
+        "vg": 0,
+        "preco": 414000,
+        "destaque": ""
+      },
+      {
+        "id": 422,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 424,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 441000,
+        "destaque": ""
+      },
+      {
+        "id": 425,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 441000,
+        "destaque": ""
+      },
+      {
+        "id": 427,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 332000,
+        "destaque": ""
+      },
+      {
+        "id": 428,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 429,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 326000,
+        "destaque": ""
+      },
+      {
+        "id": 501,
+        "area": 35.0,
+        "vg": 0,
+        "preco": 467000,
+        "destaque": ""
+      },
+      {
+        "id": 503,
+        "area": 35.0,
+        "vg": 0,
+        "preco": 468000,
+        "destaque": ""
+      },
+      {
+        "id": 504,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 346000,
+        "destaque": ""
+      },
+      {
+        "id": 505,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 506,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 507,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 508,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 344000,
+        "destaque": ""
+      },
+      {
+        "id": 509,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 510,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 513,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 514,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 515,
+        "area": 30.8,
+        "vg": 0,
+        "preco": 420000,
+        "destaque": ""
+      },
+      {
+        "id": 516,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 532000,
+        "destaque": ""
+      },
+      {
+        "id": 517,
+        "area": 29.6,
+        "vg": 0,
+        "preco": 396000,
+        "destaque": ""
+      },
+      {
+        "id": 518,
+        "area": 39.6,
+        "vg": 0,
+        "preco": 530000,
+        "destaque": ""
+      },
+      {
+        "id": 519,
+        "area": 33.1,
+        "vg": 0,
+        "preco": 443000,
+        "destaque": ""
+      },
+      {
+        "id": 520,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 331000,
+        "destaque": ""
+      },
+      {
+        "id": 526,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 337000,
+        "destaque": ""
+      },
+      {
+        "id": 527,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 337000,
+        "destaque": ""
+      },
+      {
+        "id": 528,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 331000,
+        "destaque": ""
+      },
+      {
+        "id": 530,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 339000,
+        "destaque": ""
+      },
+      {
+        "id": 603,
+        "area": 35.0,
+        "vg": 0,
+        "preco": 468000,
+        "destaque": ""
+      },
+      {
+        "id": 604,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 346000,
+        "destaque": ""
+      },
+      {
+        "id": 605,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 606,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 607,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 608,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 344000,
+        "destaque": ""
+      },
+      {
+        "id": 609,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 610,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 611,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 344000,
+        "destaque": ""
+      },
+      {
+        "id": 612,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 613,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 615,
+        "area": 30.8,
+        "vg": 0,
+        "preco": 420000,
+        "destaque": ""
+      },
+      {
+        "id": 616,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 532000,
+        "destaque": ""
+      },
+      {
+        "id": 619,
+        "area": 33.1,
+        "vg": 0,
+        "preco": 443000,
+        "destaque": ""
+      },
+      {
+        "id": 620,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 331000,
+        "destaque": ""
+      },
+      {
+        "id": 622,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 337000,
+        "destaque": ""
+      },
+      {
+        "id": 624,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 447000,
+        "destaque": ""
+      },
+      {
+        "id": 625,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 447000,
+        "destaque": ""
+      },
+      {
+        "id": 704,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 346000,
+        "destaque": ""
+      },
+      {
+        "id": 705,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 708,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 344000,
+        "destaque": ""
+      },
+      {
+        "id": 709,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 710,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 711,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 344000,
+        "destaque": ""
+      },
+      {
+        "id": 712,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 713,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 716,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 532000,
+        "destaque": ""
+      },
+      {
+        "id": 719,
+        "area": 33.1,
+        "vg": 0,
+        "preco": 443000,
+        "destaque": ""
+      },
+      {
+        "id": 721,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 331000,
+        "destaque": ""
+      },
+      {
+        "id": 724,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 447000,
+        "destaque": ""
+      },
+      {
+        "id": 726,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 337000,
+        "destaque": ""
+      },
+      {
+        "id": 728,
+        "area": 24.7,
+        "vg": 0,
+        "preco": 331000,
+        "destaque": ""
+      },
+      {
+        "id": 730,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 339000,
+        "destaque": ""
+      },
+      {
+        "id": 804,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 346000,
+        "destaque": ""
+      },
+      {
+        "id": 805,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 806,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 343000,
+        "destaque": ""
+      },
+      {
+        "id": 808,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 344000,
+        "destaque": ""
+      },
+      {
+        "id": 809,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 810,
+        "area": 28.5,
+        "vg": 0,
+        "preco": 389000,
+        "destaque": ""
+      },
+      {
+        "id": 816,
+        "area": 39.8,
+        "vg": 0,
+        "preco": 532000,
+        "destaque": ""
+      },
+      {
+        "id": 824,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 447000,
+        "destaque": ""
+      },
+      {
+        "id": 825,
+        "area": 33.4,
+        "vg": 0,
+        "preco": 447000,
+        "destaque": ""
+      },
+      {
+        "id": 827,
+        "area": 25.2,
+        "vg": 0,
+        "preco": 337000,
+        "destaque": ""
+      },
+      {
+        "id": 830,
+        "area": 25.4,
+        "vg": 0,
+        "preco": 339000,
+        "destaque": ""
+      }
     ]
   }
 ]
