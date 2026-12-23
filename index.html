@@ -6,92 +6,74 @@
 
   <!-- =========================================================
        NORMANDO | NEGÓCIOS IMOBILIÁRIOS
-       DOCUMENTAÇÃO TÉCNICA DO PROJETO
+       DOCUMENTAÇÃO TÉCNICA
        =========================================================
 
-       ARQUIVO:
-       index.html
-
-       FINALIDADE:
-       Página institucional de apresentação e centralização dos
-       canais digitais da marca NORMANDO | Negócios Imobiliários.
+       ARQUIVO: index.html
+       FINALIDADE: Página institucional e central de links.
 
        DOMÍNIO PREVISTO:
        https://nimob.n74.com.br/
 
        IDENTIDADE VISUAL:
-       - Fundo marrom escuro: #201812
-       - Champagne: #D7B192
-       - Dourado claro: #E9CBA1
-       - Marfim: #ECE9E2
-       - Bronze: #4B3424
-       - Tipografia: DM Sans
-       - Logotipo: logo.png, com fundo transparente.
+       Fundo: #201812
+       Champagne: #D7B192
+       Dourado: #E9CBA1
+       Marfim: #ECE9E2
+       Bronze: #4B3424
+       Fonte: DM Sans
 
-       ESTRUTURA ESPERADA DA PASTA:
-       /
-       ├── index.html
-       └── logo.png
+       ARQUIVOS NA RAIZ:
+       - index.html
+       - logo.png
 
        FUNCIONALIDADES:
-       1. Apresentação da marca.
-       2. Acesso ao WhatsApp.
-       3. Acesso aos imóveis da Construtora Tibério.
-       4. Acesso ao Instagram.
-       5. Acesso ao Facebook.
-       6. Descrição dos botões ao passar o mouse ou receber foco.
-
-       SEGURANÇA:
-       - Esta página não contém autenticação ou senhas.
-       - Não armazenar credenciais em HTML, CSS ou JavaScript.
-       - Não considerar bloqueio de botão direito como proteção.
-       - Links externos utilizam rel="noopener noreferrer".
+       - Layout adaptável à tela.
+       - Ocupação de 100% da altura disponível.
+       - Logo transparente.
+       - Botões verticais.
+       - Descrições ao passar o mouse ou focar.
+       - Links externos protegidos com noopener noreferrer.
 
        SEO:
-       - Metadados em português brasileiro.
-       - Título e descrição próprios.
-       - URL canônica.
+       - Title e description.
+       - Keywords.
+       - Canonical.
+       - Robots.
        - Open Graph.
        - Twitter Cards.
-       - Dados estruturados Schema.org.
-       - HTML semântico.
-       - Indexação habilitada.
+       - Schema.org Organization.
 
        ACESSIBILIDADE:
-       - Idioma declarado.
+       - HTML semântico.
+       - Idioma pt-BR.
        - Texto alternativo da logo.
-       - Navegação semântica.
-       - Foco visível pelo teclado.
-       - Contraste visual.
-       - Respeito à preferência por movimento reduzido.
+       - Foco visível.
+       - Movimento reduzido.
 
        RESPONSIVIDADE:
-       - Layout adaptável a celulares, tablets e computadores.
-       - Botões organizados verticalmente.
-       - Área de interação adequada para dispositivos móveis.
+       - 100svh como altura mínima de referência.
+       - 100dvh como altura dinâmica preferencial.
+       - Largura integral disponível.
+       - Adaptação para dispositivos móveis.
+
+       TELA CHEIA:
+       O HTML ocupa a área útil da janela do navegador.
+       Não força F11 nem fullscreen nativo, pois os navegadores
+       exigem interação explícita do usuário para essa operação.
+
+       SEGURANÇA:
+       Não existem senhas ou credenciais nesta página.
+       Não utilizar bloqueio de botão direito como segurança.
 
        MANUTENÇÃO:
-       - Alterações devem preservar esta documentação.
-       - Atualizar os metadados quando houver mudança de marca,
-         domínio, descrição ou posicionamento.
-       - Atualizar os dados estruturados se os dados institucionais
-         forem alterados.
-       - Conferir todos os links antes de publicar.
-       - Manter logo.png na raiz do site.
-
-       IMPORTANTE SOBRE SEO:
-       Os metadados ajudam os mecanismos de busca a compreender
-       a página, mas não garantem posicionamento ou indexação.
-       A URL canônica deve corresponder ao domínio definitivo.
-       Para indexação efetiva, o site precisa estar publicado,
-       acessível aos robôs e sem bloqueios externos.
+       Preservar esta documentação em futuras atualizações.
+       Conferir domínio, links, logo e metadados antes da publicação.
 
        ========================================================= -->
 
 
-  <!-- =========================================================
-       1. CONFIGURAÇÕES BÁSICAS
-       ========================================================= -->
+  <!-- 1. CONFIGURAÇÕES BÁSICAS -->
 
   <meta charset="UTF-8">
 
@@ -110,7 +92,7 @@
         content="NORMANDO Negócios Imobiliários. Conheça lançamentos e imóveis prontos em São Paulo, com oportunidades para morar, conquistar seu primeiro imóvel ou investir.">
 
   <meta name="keywords"
-        content="Normando Negócios Imobiliários, imóveis em São Paulo, apartamentos em São Paulo, lançamentos imobiliários, imóveis para investir, primeiro imóvel, Construtora Tibério, studios em São Paulo">
+        content="Normando Negócios Imobiliários, imóveis em São Paulo, apartamentos, lançamentos imobiliários, imóveis para investir, primeiro imóvel, Construtora Tibério, studios">
 
   <meta name="author"
         content="NORMANDO | Negócios Imobiliários">
@@ -121,17 +103,11 @@
   <meta name="googlebot"
         content="index, follow">
 
-  <meta name="format-detection"
-        content="telephone=no">
-
   <link rel="canonical"
         href="https://nimob.n74.com.br/">
 
 
-  <!-- =========================================================
-       2. OPEN GRAPH
-       COMPARTILHAMENTO EM REDES SOCIAIS E WHATSAPP
-       ========================================================= -->
+  <!-- 2. OPEN GRAPH -->
 
   <meta property="og:type"
         content="website">
@@ -158,9 +134,7 @@
         content="Logotipo NORMANDO Negócios Imobiliários">
 
 
-  <!-- =========================================================
-       3. TWITTER CARDS
-       ========================================================= -->
+  <!-- 3. TWITTER CARDS -->
 
   <meta name="twitter:card"
         content="summary">
@@ -174,14 +148,8 @@
   <meta name="twitter:image"
         content="https://nimob.n74.com.br/logo.png">
 
-  <meta name="twitter:image:alt"
-        content="NORMANDO Negócios Imobiliários">
 
-
-  <!-- =========================================================
-       4. FAVICON
-       UTILIZA A LOGO DA MARCA
-       ========================================================= -->
+  <!-- 4. FAVICON -->
 
   <link rel="icon"
         type="image/png"
@@ -191,9 +159,7 @@
         href="logo.png">
 
 
-  <!-- =========================================================
-       5. FONTES EXTERNAS
-       ========================================================= -->
+  <!-- 5. FONTES -->
 
   <link rel="preconnect"
         href="https://fonts.googleapis.com">
@@ -206,10 +172,7 @@
         rel="stylesheet">
 
 
-  <!-- =========================================================
-       6. DADOS ESTRUTURADOS
-       SCHEMA.ORG / ORGANIZATION
-       ========================================================= -->
+  <!-- 6. DADOS ESTRUTURADOS SCHEMA.ORG -->
 
   <script type="application/ld+json">
   {
@@ -227,25 +190,15 @@
     ],
     "areaServed": {
       "@type": "City",
-      "name": "São Paulo",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "São Paulo"
-      }
+      "name": "São Paulo"
     }
   }
   </script>
 
 
-  <!-- =========================================================
-       7. ESTILIZAÇÃO CSS
-       ========================================================= -->
+  <!-- 7. CSS / ESTILIZAÇÃO -->
 
   <style>
-
-    /* ---------------------------------------------------------
-       VARIÁVEIS DA IDENTIDADE VISUAL
-       --------------------------------------------------------- */
 
     :root {
       --fundo: #201812;
@@ -258,9 +211,7 @@
     }
 
 
-    /* ---------------------------------------------------------
-       CONFIGURAÇÃO GLOBAL
-       --------------------------------------------------------- */
+    /* RESET GLOBAL */
 
     * {
       box-sizing: border-box;
@@ -269,12 +220,22 @@
     }
 
 
-    /* ---------------------------------------------------------
-       CORPO DA PÁGINA
-       --------------------------------------------------------- */
+    /* ÁREA PRINCIPAL DA JANELA */
+
+    html {
+      width: 100%;
+      min-height: 100%;
+      background: var(--fundo);
+    }
 
     body {
+      width: 100%;
       min-height: 100vh;
+      min-height: 100svh;
+
+      /* Altura dinâmica da tela, quando suportada */
+      min-height: 100dvh;
+
       background: var(--fundo);
       color: var(--marfim);
       font-family: var(--fonte-principal);
@@ -283,24 +244,23 @@
       justify-content: center;
       align-items: center;
 
-      padding: 45px 20px;
+      padding: 35px 20px;
+
+      overflow-x: hidden;
     }
 
 
-    /* ---------------------------------------------------------
-       CONTAINER PRINCIPAL
-       --------------------------------------------------------- */
+    /* CONTAINER */
 
     .container {
       width: 100%;
       max-width: 460px;
+      margin: auto;
       text-align: center;
     }
 
 
-    /* ---------------------------------------------------------
-       IDENTIDADE / LOGOTIPO
-       --------------------------------------------------------- */
+    /* LOGOTIPO */
 
     .brand {
       margin-bottom: 30px;
@@ -319,27 +279,21 @@
     }
 
 
-    /* ---------------------------------------------------------
-       TEXTO DE APRESENTAÇÃO
-       --------------------------------------------------------- */
+    /* APRESENTAÇÃO */
 
     .description {
       color: var(--marfim);
-
       opacity: 0.88;
 
       font-size: 14px;
       line-height: 1.8;
 
       margin: 25px auto 32px;
-
       max-width: 350px;
     }
 
 
-    /* ---------------------------------------------------------
-       ÁREA DOS BOTÕES
-       --------------------------------------------------------- */
+    /* BOTÕES */
 
     .links {
       display: flex;
@@ -347,18 +301,12 @@
       gap: 15px;
     }
 
-
-    /* ---------------------------------------------------------
-       BOTÕES / LINKS
-       --------------------------------------------------------- */
-
     .link-button {
       display: flex;
       flex-direction: column;
       justify-content: center;
 
       min-height: 62px;
-
       padding: 15px 22px;
 
       border: 1px solid var(--champagne);
@@ -376,9 +324,7 @@
     }
 
 
-    /* ---------------------------------------------------------
-       TÍTULO DOS BOTÕES
-       --------------------------------------------------------- */
+    /* TÍTULO DOS BOTÕES */
 
     .link-title {
       font-size: 14px;
@@ -387,10 +333,7 @@
     }
 
 
-    /* ---------------------------------------------------------
-       DESCRIÇÃO DOS BOTÕES
-       VISÍVEL AO PASSAR O MOUSE OU RECEBER FOCO
-       --------------------------------------------------------- */
+    /* DESCRIÇÕES DOS BOTÕES */
 
     .link-description {
       max-height: 0;
@@ -409,15 +352,11 @@
     }
 
 
-    /* ---------------------------------------------------------
-       INTERAÇÃO DOS BOTÕES
-       --------------------------------------------------------- */
+    /* EFEITO DE INTERAÇÃO */
 
     .link-button:hover,
     .link-button:focus-visible {
-
       background: rgba(215, 177, 146, 0.10);
-
       border-color: var(--dourado);
 
       transform: translateY(-2px);
@@ -427,18 +366,13 @@
 
     .link-button:hover .link-description,
     .link-button:focus-visible .link-description {
-
       max-height: 70px;
-
       opacity: 1;
-
       margin-top: 7px;
     }
 
 
-    /* ---------------------------------------------------------
-       RODAPÉ
-       --------------------------------------------------------- */
+    /* RODAPÉ */
 
     .footer {
       margin-top: 42px;
@@ -452,15 +386,12 @@
     }
 
 
-    /* ---------------------------------------------------------
-       RESPONSIVIDADE
-       CELULARES E TELAS PEQUENAS
-       --------------------------------------------------------- */
+    /* TELAS MENORES */
 
     @media (max-width: 480px) {
 
       body {
-        padding: 35px 20px;
+        padding: 30px 20px;
       }
 
       .logo {
@@ -475,19 +406,43 @@
     }
 
 
-    /* ---------------------------------------------------------
-       ACESSIBILIDADE
-       RESPEITA PREFERÊNCIA POR MOVIMENTO REDUZIDO
-       --------------------------------------------------------- */
+    /* TELAS COM POUCA ALTURA */
+
+    @media (max-height: 650px) {
+
+      body {
+        align-items: flex-start;
+      }
+
+      .logo {
+        width: 135px;
+        height: 135px;
+      }
+
+      .brand {
+        margin-bottom: 18px;
+      }
+
+      .description {
+        margin-top: 15px;
+        margin-bottom: 20px;
+      }
+
+      .footer {
+        margin-top: 25px;
+      }
+
+    }
+
+
+    /* ACESSIBILIDADE */
 
     @media (prefers-reduced-motion: reduce) {
 
       *,
       *::before,
       *::after {
-
         transition: none !important;
-
       }
 
     }
@@ -498,7 +453,7 @@
 
 
 <!-- =========================================================
-     8. CONTEÚDO VISÍVEL DA PÁGINA
+     8. CONTEÚDO DA PÁGINA
      ========================================================= -->
 
 <body>
@@ -506,9 +461,7 @@
   <main class="container">
 
 
-    <!-- -------------------------------------------------------
-         LOGOTIPO
-         ------------------------------------------------------- -->
+    <!-- LOGOTIPO -->
 
     <header class="brand">
 
@@ -524,11 +477,9 @@
     </header>
 
 
-    <!-- -------------------------------------------------------
-         APRESENTAÇÃO INSTITUCIONAL
-         ------------------------------------------------------- -->
+    <!-- APRESENTAÇÃO -->
 
-    <section aria-label="Apresentação">
+    <section aria-label="Apresentação institucional">
 
       <p class="description">
         Lançamentos e imóveis prontos em São Paulo.
@@ -539,10 +490,7 @@
     </section>
 
 
-    <!-- -------------------------------------------------------
-         NAVEGAÇÃO PRINCIPAL
-         CANAIS DIGITAIS DA MARCA
-         ------------------------------------------------------- -->
+    <!-- NAVEGAÇÃO -->
 
     <nav class="links"
          aria-label="Canais de atendimento">
@@ -558,9 +506,7 @@
         aria-label="WhatsApp: atendimento personalizado"
       >
 
-        <span class="link-title">
-          WHATSAPP
-        </span>
+        <span class="link-title">WHATSAPP</span>
 
         <span class="link-description">
           Fale diretamente comigo e receba atendimento personalizado.
@@ -579,9 +525,7 @@
         aria-label="Imóveis da Construtora Tibério"
       >
 
-        <span class="link-title">
-          IMÓVEIS TIBÉRIO
-        </span>
+        <span class="link-title">IMÓVEIS TIBÉRIO</span>
 
         <span class="link-description">
           Conheça os empreendimentos e as oportunidades da Construtora Tibério.
@@ -600,9 +544,7 @@
         aria-label="Instagram NORMANDO Negócios Imobiliários"
       >
 
-        <span class="link-title">
-          INSTAGRAM
-        </span>
+        <span class="link-title">INSTAGRAM</span>
 
         <span class="link-description">
           Acompanhe novidades, lançamentos e conteúdos do mercado imobiliário.
@@ -621,9 +563,7 @@
         aria-label="Facebook NORMANDO Negócios Imobiliários"
       >
 
-        <span class="link-title">
-          FACEBOOK
-        </span>
+        <span class="link-title">FACEBOOK</span>
 
         <span class="link-description">
           Acesse nossa página e acompanhe as publicações.
@@ -635,9 +575,7 @@
     </nav>
 
 
-    <!-- -------------------------------------------------------
-         RODAPÉ INSTITUCIONAL
-         ------------------------------------------------------- -->
+    <!-- RODAPÉ -->
 
     <footer class="footer">
 
@@ -652,7 +590,6 @@
 
 </html>
 
-
 <!-- =========================================================
-     FIM DA DOCUMENTAÇÃO E DO ARQUIVO
+     FIM DO DOCUMENTO
      ========================================================= -->
